@@ -1032,3 +1032,28 @@ main .ct-body h3{margin:0 0 20px;font-size:1.75rem}
     .ct-body{padding:22px 18px}
     .ct-two{grid-template-columns:1fr;gap:0}
 }
+/* both contact cards share one height: the photo and the message box take up the slack */
+@media (min-width:992px){
+    .ct-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+    .ct-card{display:flex;flex-direction:column}
+    .ct-info>img{flex:1 1 0;height:auto;min-height:240px}
+    .ct-form .ct-body,.ct-form form{display:flex;flex:1;flex-direction:column}
+    .ct-field:has(textarea){display:flex;flex:1;flex-direction:column}
+    .ct-field textarea.form-control{flex:1}
+    .ct-form .ct-send{flex:none}
+}
+
+/* Blog cards: longer descriptions cut with an ellipsis so every card lines up */
+.blog .post-desc,.blog .post h3{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.blog .post h3{-webkit-line-clamp:2;line-height:1.3}
+.blog .post-desc{-webkit-line-clamp:3}
+.blog .post--featured .post-desc{-webkit-line-clamp:4}
+.blog .post--featured .post-body>*{flex-shrink:0}
+.blog .post-grid .post-body{display:flex;flex-direction:column}
+.blog .post-grid .post-body h3{min-height:2.6em}
+.blog .post-grid .post-more{align-self:flex-start;margin-top:auto}
+@media (max-width:575px){
+    .blog .post-grid .post-body h3{min-height:0}
+    .blog .post-grid .post-body>p.post-desc{display:-webkit-box;-webkit-line-clamp:2;margin:6px 0 0;font-size:.8125rem;line-height:1.5}
+}
+@media (max-width:575px){.blog .post-grid .post{min-height:152px}}
