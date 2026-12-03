@@ -8,7 +8,7 @@
     'Home': 'Trang chủ', 'The Hotel': 'Khách sạn', 'Accommodation': 'Phòng nghỉ', 'Services': 'Dịch vụ', 'Gallery': 'Thư viện ảnh', 'Travel Blog': 'Cẩm nang', 'Contact': 'Liên hệ', 'Book Now': 'Đặt phòng', 'Booking': 'Đặt phòng',
     'Hotels · Cafe · Spa': 'Khách sạn · Cà phê · Spa', 'Phone:': 'Điện thoại:', 'Email:': 'Email:', 'Email': 'Email', 'Phone': 'Điện thoại',
     '60 Hung Vuong, Hoi An Ward': '60 Hùng Vương, phường Hội An', 'Da Nang City, Vietnam': 'Thành phố Đà Nẵng, Việt Nam', '60 Hung Vuong, Hoi An': '60 Hùng Vương, Hội An',
-    '© Chilala Hoi An · Template by Ansonika': '© Chilala Hội An · Template by Ansonika', 'Chilala Hoi An Joint Stock Company': 'Công ty Cổ phần Chilala Hội An',
+    '© Chilala Hoi An': '© Chilala Hội An', 'Chilala Hoi An Joint Stock Company': 'Công ty Cổ phần Chilala Hội An',
     // page titles
     'Chilala Hoi An - Hotels, Cafe & Spa': 'Chilala Hội An - Khách sạn, Cà phê & Spa', 'About - Chilala Hoi An': 'Khách sạn - Chilala Hội An', 'Rooms & Suites - Chilala Hoi An': 'Phòng nghỉ - Chilala Hội An', 'Cafe & Spa - Chilala Hoi An': 'Dịch vụ - Chilala Hội An', 'Gallery - Chilala Hoi An': 'Thư viện ảnh - Chilala Hội An', 'Travel Blog - Chilala Hoi An': 'Cẩm nang du lịch - Chilala Hội An', 'Contact - Chilala Hoi An': 'Liên hệ - Chilala Hội An', 'Booking - Chilala Hoi An': 'Đặt phòng - Chilala Hội An',
     // home and about
@@ -91,6 +91,18 @@
     'Sand, sea and beachside restaurants a short ride from town. An Bang is an easy escape when the old town feels warm and busy, with room to walk, simple places to eat and the sound of waves instead of traffic.': 'Cát, biển và những quán ăn ven bờ chỉ cách phố một đoạn ngắn. An Bàng là nơi trốn nóng dễ dàng khi phố cổ đông đúc, có chỗ để dạo bộ, quán ăn giản dị và tiếng sóng thay cho tiếng xe.',
     'Egg coffee, salted coffee and coconut coffee downstairs. Pho Xua Cafe also serves matcha, yogurt drinks and fresh fruit juice, so you can sit indoors or in the stone garden and take a break between walks around town.': 'Cà phê trứng, cà phê muối và cà phê dừa ngay tầng dưới. Phố Xưa Cafe còn có matcha, đồ uống sữa chua và nước ép trái cây, để bạn ngồi trong nhà hoặc ngoài vườn đá nghỉ chân giữa những lần dạo phố.',
     'Bread, eggs, salad, fruit and yogurt, included with your room. Take your time at the table, fill a plate with fresh food and plan the day ahead before heading out to the old town, the villages or the beach.': 'Bánh mì, trứng, salad, trái cây và sữa chua, đã gồm trong giá phòng. Cứ thong thả ngồi ăn, lấy một đĩa đồ tươi và lên kế hoạch cho cả ngày trước khi ra phố cổ, về làng quê hay xuống biển.',
+    'Five ways to stay, from a cosy room for two to a two-bedroom apartment for the family.': 'Năm lựa chọn lưu trú, từ phòng ấm cúng cho hai người đến căn hộ hai phòng ngủ cho cả gia đình.',
+    'Breakfast included': 'Gồm bữa sáng',
+    'VAT included': 'Đã gồm VAT',
+    'Side by side': 'Đặt cạnh nhau',
+    'Compare rooms': 'So sánh phòng',
+    'All rooms': 'Tất cả phòng',
+    '2 adults': '2 người lớn',
+    '4 adults': '4 người lớn',
+    'Room': 'Phòng',
+    'Price per night': 'Giá mỗi đêm',
+    'Not sure which room fits?': 'Chưa biết chọn phòng nào?',
+    'Tell us who is travelling and we will suggest one.': 'Cho chúng tôi biết đoàn của bạn, chúng tôi sẽ gợi ý phòng phù hợp.',
     // form replies (from phpmailer/ and validate.js)
     'Please choose your dates.': 'Vui lòng chọn ngày.', 'Please enter your name.': 'Vui lòng nhập tên.', 'Please enter a valid email address.': 'Vui lòng nhập email hợp lệ.', 'Please write your message.': 'Vui lòng nhập nội dung.', 'Please answer the question: 3 + 1 = ?': 'Vui lòng trả lời: 3 + 1 = ?', 'Thank you. Your request has been sent; we will reply by email.': 'Cảm ơn bạn. Yêu cầu đã được gửi; chúng tôi sẽ trả lời qua email.', 'Thank you. Your message has been sent.': 'Cảm ơn bạn. Tin nhắn đã được gửi.', 'Sorry, your request could not be sent. Please call 0909.720.720.': 'Xin lỗi, chưa gửi được yêu cầu. Vui lòng gọi 0909.720.720.', 'Sorry, your request could not be sent. Please try again or call 0909.720.720.': 'Xin lỗi, chưa gửi được yêu cầu. Vui lòng thử lại hoặc gọi 0909.720.720.'
     };

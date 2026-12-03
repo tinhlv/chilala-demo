@@ -31,7 +31,7 @@
     <link href="css/custom.css" rel="stylesheet">
 
     <!-- DESIGN SYSTEM (load last) -->
-    <link href="css/design-system.css?v=50" rel="stylesheet">
+    <link href="css/design-system.css?v=51" rel="stylesheet">
 </head>
 
 <body>
@@ -92,6 +92,8 @@
 
         <div class="mz-intro" id="rooms">
             <div class="room-heading"><small>Our rooms</small><h2>Choose your room</h2></div>
+            <p class="mz-lead">Five ways to stay, from a cosy room for two to a two-bedroom apartment for the family.</p>
+            <ul class="mz-perks"><li><span class="ms" aria-hidden="true">restaurant</span><span>Breakfast included</span></li><li><span class="ms" aria-hidden="true">confirmation_number</span><span>VAT included</span></li><li><span class="ms" aria-hidden="true">pool</span><span>Courtyard Pool</span></li><li><span class="ms" aria-hidden="true">local_cafe</span><span>Pho Xua Cafe</span></li></ul>
         </div>
         <nav class="mz-nav" aria-label="Room types"><div class="container"><a href="#suite"><span class="room-name">King Suite Grande</span><span class="room-rate">750,000 VND</span></a><a href="#balcony"><span class="room-name">King Balcony Studio</span><span class="room-rate">900,000 VND</span></a><a href="#family"><span class="room-name">Familia Studio</span><span class="room-rate">2,000,000 VND</span></a><a href="#casa"><span class="room-name">Casa Deluxe Apartment</span><span class="room-rate">2,800,000 VND</span></a><a href="#lux"><span class="room-name">Familia Balcony Lux Studio</span><span class="room-rate">2,400,000 VND</span></a></div></nav>
         <section class="mz-room" id="suite" aria-label="King Suite Grande">
@@ -189,6 +191,24 @@
                 </div>
             </div>
         </section>
+        <section class="rc" id="compare" aria-labelledby="rc-title">
+            <div class="container">
+                <div class="rc-head">
+                    <p class="rc-kicker">Side by side</p>
+                    <h2 id="rc-title">Compare rooms</h2>
+                    <div class="rc-filter" role="group" aria-label="Guests"><button type="button" data-guests="0" aria-pressed="true">All rooms</button><button type="button" data-guests="2" aria-pressed="false">2 adults</button><button type="button" data-guests="4" aria-pressed="false">4 adults</button></div>
+                </div>
+                <table class="rc-table">
+                    <thead><tr><th scope="col">Room</th><th scope="col">Size</th><th scope="col">Beds</th><th scope="col">Guests</th><th scope="col">Price per night</th><th scope="col"><span class="visually-hidden">Book Now</span></th></tr></thead>
+                    <tbody><tr data-adults="2"><th scope="row"><a href="#suite"><img src="img/chilala/photos/suite/01.jpg" alt="" loading="lazy"><span>King Suite Grande</span></a></th><td data-label="Size">25 m&sup2;</td><td data-label="Beds">1 king bed (2.6 m)</td><td data-label="Guests">2 adults + 1 child under 6</td><td class="rc-price"><strong>750,000</strong> VND</td><td class="rc-go"><a href="booking.html?room=King%20Suite%20Grande#booking_section">Book Now</a></td></tr><tr data-adults="2"><th scope="row"><a href="#balcony"><img src="img/chilala/photos/balcony/01.jpg" alt="" loading="lazy"><span>King Balcony Studio</span></a></th><td data-label="Size">20 m&sup2;</td><td data-label="Beds">1 king bed</td><td data-label="Guests">2 adults + 1 child under 6</td><td class="rc-price"><strong>900,000</strong> VND</td><td class="rc-go"><a href="booking.html?room=King%20Balcony%20Studio#booking_section">Book Now</a></td></tr><tr data-adults="4"><th scope="row"><a href="#family"><img src="img/chilala/photos/family/01.jpg" alt="" loading="lazy"><span>Familia Studio</span></a></th><td data-label="Size">24 m&sup2;</td><td data-label="Beds">2 king beds</td><td data-label="Guests">4 adults + 2 children under 6</td><td class="rc-price"><strong>2,000,000</strong> VND</td><td class="rc-go"><a href="booking.html?room=Familia%20Studio#booking_section">Book Now</a></td></tr><tr data-adults="4"><th scope="row"><a href="#casa"><img src="img/chilala/photos/casa/01.jpg" alt="" loading="lazy"><span>Casa Deluxe Apartment</span></a></th><td data-label="Size">50 m&sup2;</td><td data-label="Beds">2 bedrooms</td><td data-label="Guests">4 adults + 1 child under 6</td><td class="rc-price"><strong>2,800,000</strong> VND</td><td class="rc-go"><a href="booking.html?room=Casa%20Deluxe%20Apartment#booking_section">Book Now</a></td></tr><tr data-adults="4"><th scope="row"><a href="#lux"><img src="img/chilala/photos/lux/01.jpg" alt="" loading="lazy"><span>Familia Balcony Lux Studio</span></a></th><td data-label="Size">47 m&sup2;</td><td data-label="Beds">2 king beds</td><td data-label="Guests">4 adults + 1 child under 6</td><td class="rc-price"><strong>2,400,000</strong> VND</td><td class="rc-go"><a href="booking.html?room=Familia%20Balcony%20Lux%20Studio#booking_section">Book Now</a></td></tr></tbody>
+                </table>
+                <div class="rc-help">
+                    <div><h3>Not sure which room fits?</h3><p>Tell us who is travelling and we will suggest one.</p></div>
+                    <div class="rc-help-actions"><a class="rc-call" href="tel:+84909720720">0909.720.720</a><a class="rc-zalo" href="https://zalo.me/0909720720" target="_blank" rel="noopener">Zalo</a></div>
+                </div>
+            </div>
+        </section>
+        <div class="rm-bar"><div><span class="rm-name"></span><span class="rm-price"></span></div><a href="booking.html#booking_section">Book Now</a></div>
         <!-- /rooms -->
     </main>
 
@@ -214,10 +234,10 @@
                 <div class="col-lg-3"><ul class="ft-links"><li><a href="index.html">Home</a></li><li><a href="about.html">The Hotel</a></li><li><a href="rooms.html">Accommodation</a></li><li><a href="facilities.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Travel Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="booking.html">Booking</a></li></ul></div>
             </div>
         </div>
-        <p class="site-credit">&copy; Chilala Hoi An &middot; Template by Ansonika</p>
+        <p class="site-credit">&copy; Chilala Hoi An</p>
     </footer>
 
-    <script src="js/lang.js?v=17"></script>
+    <script src="js/lang.js?v=19"></script>
     <script src="js/common_scripts.js"></script>
     <script src="js/common_functions.js"></script>
     <script src="js/motion.js"></script>
@@ -238,6 +258,7 @@
         document.querySelectorAll('.mz-room').forEach(function (r) { seen.observe(r); });
     })();
     </script>
+    <script src="js/rooms.js?v=2"></script>
     <script src="js/mobile-menu.js?v=4"></script>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(f.method==='post'){e.preventDefault();e.stopImmediatePropagation();alert('Bản demo: biểu mẫu chưa gửi email. / Demo only: this form does not send.');}},true);</script>
 </body>
