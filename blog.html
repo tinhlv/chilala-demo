@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Pattaya&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
     
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&amp;icon_names=ac_unit,apartment,arrow_forward,balcony,bathtub,beach_access,bed,calendar_month,call,celebration,checkroom,child_care,confirmation_number,countertops,desk,directions_car,group,kitchen,light_mode,local_cafe,location_on,mail,mode_fan,photo_library,pool,restaurant,sailing,schedule,search,shower,spa,square_foot,temple_buddhist,tv,two_wheeler,weekend,window&amp;display=block" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&amp;icon_names=ac_unit,apartment,arrow_forward,balcony,bathtub,beach_access,bed,calendar_month,call,celebration,checkroom,child_care,confirmation_number,countertops,desk,directions_car,group,kitchen,light_mode,local_cafe,location_on,mail,mode_fan,photo_library,pool,restaurant,sailing,schedule,shower,spa,square_foot,temple_buddhist,tv,two_wheeler,weekend,window&amp;display=block" rel="stylesheet">
 
     <!-- BASE CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -86,7 +86,6 @@
                     <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">&rsaquo;</span><span aria-current="page">Travel Blog</span></nav>
                     <p class="banner-kicker">Chilala travel notes</p>
                     <h1>Travel Blog</h1>
-                    <form class="blog-search" role="search"><span class="ms" aria-hidden="true">search</span><input type="search" id="blog-q" placeholder="Search places, tips, food" aria-label="Search articles"><button type="submit">Search</button></form>
                 </div>
             </div>
         </div>
@@ -150,7 +149,6 @@
                     <a class="post-more" href="blog-breakfast.html">Read more <span class="ms" aria-hidden="true">arrow_forward</span></a>
                 </div>
             </article></div>
-            <p class="blog-empty text-center" hidden>No articles match your search.</p>
             <div class="blog-cta">
                 <div><h2>Planning your days in Hoi An?</h2><p>Ask us about car and motorbike rental or attraction tickets.</p></div>
                 <div class="blog-cta-actions"><a class="btn_1" href="booking.html#booking_section">Book Now</a><a class="btn_1 outline" href="tel:+84909720720">Call 0909.720.720</a></div>
@@ -186,23 +184,6 @@
     <script src="js/common_scripts.js"></script>
     <script src="js/common_functions.js"></script>
     <script src="js/motion.js"></script>
-    <script>
-    // search narrows the article list
-    (function () {
-        var posts = document.querySelectorAll('.post'), q = document.getElementById('blog-q');
-        function plain(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }
-        function show() {
-            var term = plain(q.value.trim()), found = 0;
-            posts.forEach(function (p) {
-                var ok = plain(p.textContent).indexOf(term) > -1;
-                p.hidden = !ok; if (ok) found++;
-            });
-            document.querySelector('.blog-empty').hidden = found > 0;
-        }
-        q.addEventListener('input', show);
-        q.form.addEventListener('submit', function (e) { e.preventDefault(); show(); document.getElementById('blog').scrollIntoView({ behavior: 'smooth' }); });
-    })();
-    </script>
     <script src="js/mobile-menu.js?v=6"></script>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(f.method==='post'){e.preventDefault();e.stopImmediatePropagation();alert('Bản demo: biểu mẫu chưa gửi email. / Demo only: this form does not send.');}},true);</script>
 </body>
