@@ -148,6 +148,22 @@
     'View the gallery': 'Xem thêm hình ảnh',
     'Your room by the pool is waiting': 'Căn phòng bên hồ bơi đang chờ bạn',
     'Chilala Hoi An. All rights reserved.': 'Chilala Hội An. Đã đăng ký bản quyền.',
+    'Five room types around the courtyard pool, from 750,000 VND a night.': 'Năm hạng phòng quanh hồ bơi trong sân, giá từ 750.000 VND mỗi đêm.', 'Compare all rooms': 'So sánh tất cả phòng',
+    'Your stay': 'Kỳ nghỉ của bạn',
+    'Your details': 'Thông tin của bạn',
+    'From 6 years old': 'Từ 6 tuổi trở lên',
+    'Under 6 years old': 'Dưới 6 tuổi',
+    'Estimated total': 'Tạm tính',
+    'No payment now. We reply by email to confirm availability.': 'Chưa cần thanh toán. Chúng tôi sẽ trả lời qua email để xác nhận phòng trống.',
+    'Select date': 'Chọn ngày',
+    'Select your check-in date': 'Chọn ngày nhận phòng',
+    'Select your check-out date': 'Chọn ngày trả phòng',
+    'Clear dates': 'Xóa ngày',
+    'Done': 'Xong',
+    'Close': 'Đóng',
+    'Previous month': 'Tháng trước',
+    'Next month': 'Tháng sau',
+    'Choose your dates': 'Chọn ngày của bạn',
     // form replies (from phpmailer/ and validate.js)
     'Please choose your dates.': 'Vui lòng chọn ngày.', 'Please enter your name.': 'Vui lòng nhập tên.', 'Please enter a valid email address.': 'Vui lòng nhập email hợp lệ.', 'Please write your message.': 'Vui lòng nhập nội dung.', 'Please answer the question: 3 + 1 = ?': 'Vui lòng trả lời: 3 + 1 = ?', 'Thank you. Your request has been sent; we will reply by email.': 'Cảm ơn bạn. Yêu cầu đã được gửi; chúng tôi sẽ trả lời qua email.', 'Thank you. Your message has been sent.': 'Cảm ơn bạn. Tin nhắn đã được gửi.', 'Sorry, your request could not be sent. Please call 0909.720.720.': 'Xin lỗi, chưa gửi được yêu cầu. Vui lòng gọi 0909.720.720.', 'Sorry, your request could not be sent. Please try again or call 0909.720.720.': 'Xin lỗi, chưa gửi được yêu cầu. Vui lòng thử lại hoặc gọi 0909.720.720.'
     };
