@@ -1,21 +1,61 @@
-// Home hero: slogans and photos fade into one another
-(function ($) {
-    var list = $('.hs-list');
-    if (!list.length || !$.fn.slick) return;
-    list.slick({
-        rows: 0,
-        fade: true,
-        speed: 1600,
-        cssEase: 'ease-in-out',
-        autoplay: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-        autoplaySpeed: 5000,
-        pauseOnHover: false,
-        pauseOnFocus: true,
-        pauseOnDotsHover: true,
-        arrows: false,
-        dots: true
+// Home hero: a light cross-fade of its own. Only opacity and transform change, so phones keep up,
+// and a photo is decoded before it is shown. It keeps Slick's class names for the styles.
+(function () {
+    var list = document.querySelector('.hs-list');
+    if (!list) return;
+    var slides = Array.prototype.slice.call(list.querySelectorAll('.hs-slide'));
+    if (slides.length < 2) return;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var dots = document.createElement('ul'), current = 0, wanted = 0, timer = 0, startX = null, startY = 0, seen = true;
+    dots.className = 'slick-dots';
+    slides.forEach(function (slide, i) {
+        var li = document.createElement('li'), button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-label', 'Photo ' + (i + 1));
+        button.addEventListener('click', function () { go(i); });
+        li.appendChild(button);
+        dots.appendChild(li);
     });
-})(window.jQuery);
+    list.appendChild(dots);
+
+    function paint() {
+        slides.forEach(function (slide, i) {
+            slide.classList.toggle('slick-active', i === current);
+            slide.setAttribute('aria-hidden', i !== current);
+            dots.children[i].classList.toggle('slick-active', i === current);
+        });
+    }
+    function plan() {
+        clearTimeout(timer);
+        if (!still && seen && !document.hidden) timer = setTimeout(function () { go(current + 1); }, 5000);
+    }
+    function go(i) {
+        wanted = (i + slides.length) % slides.length;
+        var next = wanted, img = slides[next].querySelector('img');
+        clearTimeout(timer);
+        function show() {
+            if (next !== wanted) return; // another photo was asked for meanwhile
+            current = next;
+            paint();
+            plan();
+        }
+        if (img.decode) img.decode().then(show, show); else show();
+    }
+    list.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; startY = e.touches[0].clientY; }, { passive: true });
+    list.addEventListener('touchend', function (e) {
+        if (startX === null) return;
+        var dx = e.changedTouches[0].clientX - startX, dy = e.changedTouches[0].clientY - startY;
+        startX = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(current + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    // no work while it is off screen or the tab is hidden
+    if (window.IntersectionObserver) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; plan(); }).observe(list);
+    document.addEventListener('visibilitychange', plan);
+
+    list.classList.add('slick-initialized', 'hs-fade');
+    paint();
+    plan();
+})();
 
 // Home "Guest moments": photo slider
 (function ($) {

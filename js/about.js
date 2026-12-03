@@ -58,7 +58,8 @@
             walk.style.setProperty('--p', p.toFixed(3));
         }
         // home slider: the photos fall behind the page as it scrolls (starts after a short delay so no edge shows)
-        if (hero) {
+        // desktop only: moving photos by script while a finger scrolls looks jerky
+        if (hero && wide.matches) {
             var lag = Math.max(0, Math.min(window.scrollY - 60, hero.offsetHeight)) * 0.35;
             hero.querySelectorAll('img').forEach(function (img) { img.style.translate = '0 ' + lag.toFixed(1) + 'px'; });
         }

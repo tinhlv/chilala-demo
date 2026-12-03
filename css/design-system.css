@@ -1552,3 +1552,65 @@ dialog.cal{width:100%;max-width:100%;margin:auto 0 0;border-radius:20px 20px 0 0
   .ab-walk .ab-card:first-of-type{grid-column:auto}
   .ab-walk .ab-card:first-of-type img{object-position:center}
 }
+
+/* menu: slides both ways, the page behind fades; no blur, which stutters on phones */
+.drawer::backdrop{background:rgba(4,36,33,.6);backdrop-filter:none;opacity:0;transition:opacity .3s ease}
+.drawer[open]{animation:none;transform:translate3d(100%,0,0);transition:transform .3s cubic-bezier(.32,.72,0,1);will-change:transform;touch-action:pan-y}
+.drawer[open].is-in{transform:translate3d(0,0,0)}
+.drawer.is-in::backdrop{opacity:1}
+@media (prefers-reduced-motion:reduce){.drawer[open],.drawer::backdrop{transition:none}}
+
+/* phones: a short footer, and a slider that leaves the booking box in sight */
+@media (max-width:991px){
+  .hero-slider,.has-m-bar .hero-slider{height:clamp(380px,62svh,560px);min-height:0}
+}
+@media (max-width:991px) and (orientation:landscape){
+  .hero-slider,.has-m-bar .hero-slider{height:max(300px,calc(100svh - 110px))}
+}
+@media (max-width:767px){
+  .site-footer.site-footer{padding-top:28px}
+  .site-footer .row.gy-5{--bs-gutter-y:.9rem}
+  .site-footer .ft-logo{width:112px;height:auto}
+  .site-footer .ft-social{margin-top:12px}
+  .site-footer .ft-social a{width:40px;height:40px}
+  .site-footer .ft-info{margin:0;text-align:center}
+  .site-footer .ft-info li{display:none}
+  .site-footer .ft-info li:first-child{display:block;margin:0;font-size:.8125rem}
+  .site-footer .ft-info li:first-child .ft-ico{display:none}
+  .site-footer .ft-links{max-width:none;column-gap:22px;flex-wrap:nowrap}
+  .site-footer .ft-links li:is(:nth-child(1),:nth-child(5),:nth-child(6),:nth-child(8)){display:none}
+  .site-footer .ft-links a{min-height:40px;font-size:.8125rem;white-space:nowrap}
+  .site-footer .site-credit{margin-top:8px;padding-block:12px;font-size:.75rem}
+}
+
+/* home slider cross-fade: stacked photos, opacity and transform only */
+.hs-fade{position:relative;touch-action:pan-y}
+.hs-fade .hs-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.2s ease,visibility 0s 1.2s}
+.hs-fade .hs-slide.slick-active{z-index:1;opacity:1;visibility:visible;transition:opacity 1.2s ease,visibility 0s}
+.hs-fade .hs-slide>img{transform:scale(1);backface-visibility:hidden;transition:transform 0s 1.2s}
+.hs-fade .hs-slide.slick-active>img{transform:scale(1.07);transition:transform 7s linear}
+.hs-fade .slick-dots{z-index:2}
+@media (max-width:991px){
+  /* phones: a plain fade, no slow zoom */
+  .hs-fade .hs-slide>img,.hs-fade .hs-slide.slick-active>img{transform:none;transition:none}
+  .rx .rx-panel a .rx-photo>img{filter:none;transition:none}
+}
+@media (prefers-reduced-motion:reduce){.hs-fade .hs-slide,.hs-fade .hs-slide>img{transition:none!important;transform:none!important}}
+
+/* phones: icons sit on one line with their text */
+@media (max-width:767px){
+  main .quick-book label{column-gap:6px;align-content:start}
+  main .quick-book label>.ms{font-size:18px;line-height:20px}
+  main .quick-book label>span:not(.ms):not([class*="cal"]){white-space:nowrap;letter-spacing:.04em;line-height:20px}
+  main .mz-info .room-specs dt{display:flex;align-items:center;gap:8px;flex:none;white-space:nowrap;letter-spacing:.1em}
+  main .mz-info .room-specs dt .ms{margin:0;line-height:1}
+  main .intro-call{display:flex;width:max-content;max-width:100%;margin-inline:auto;align-items:center;gap:12px;text-align:left}
+  main .intro-call>.ms{display:flex;flex:none;align-items:center;justify-content:center;width:48px;height:48px;margin:0;border:1px solid #e6d7ac;border-radius:50%;font-size:22px}
+  main .intro-call>span:last-child{display:grid;text-align:left;line-height:1.35}
+  main .fx-travel ul li{grid-template-columns:44px 1fr!important;column-gap:14px!important;align-content:center}
+  main .fx-travel ul li>.ms{grid-column:1;grid-row:1/span 2;justify-self:center;align-self:center;width:44px;text-align:center;font-size:30px;line-height:44px}
+  main .fx-travel ul li :is(h3,p){grid-column:2}
+  main .fx-travel ul li h3{margin-bottom:2px!important}
+  .m-bar{grid-template-columns:1.15fr 1fr 1.5fr}
+  .m-bar a{white-space:nowrap;padding-inline:6px;gap:6px}
+}

@@ -115,9 +115,25 @@
         else if (e.target.closest('.drawer-more')) { showRooms(true); back.focus(); }
         else if (e.target.closest('.drawer-back')) { showRooms(false); main.querySelector('.drawer-more').focus(); }
         // the dialog itself is only hit when the backdrop is tapped
-        else if (e.target === drawer || e.target.closest('.drawer-close, a')) drawer.close();
+        else if (e.target === drawer || e.target.closest('.drawer-close, a')) shut();
     });
-    drawer.addEventListener('close', function () { document.documentElement.classList.remove('drawer-open'); });
+    // slide out before the dialog really closes
+    var closing = 0;
+    function shut() {
+        if (!drawer.open || closing) return;
+        drawer.classList.remove('is-in');
+        closing = setTimeout(function () { closing = 0; drawer.close(); }, 300);
+    }
+    drawer.addEventListener('cancel', function (e) { e.preventDefault(); shut(); }); // Escape key
+    // swipe the panel to the right to close it
+    var startX = null, startY = 0;
+    drawer.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; startY = e.touches[0].clientY; }, { passive: true });
+    drawer.addEventListener('touchend', function (e) {
+        var t = e.changedTouches[0];
+        if (startX !== null && t.clientX - startX > 70 && Math.abs(t.clientY - startY) < 60) shut();
+        startX = null;
+    }, { passive: true });
+    drawer.addEventListener('close', function () { drawer.classList.remove('is-in'); document.documentElement.classList.remove('drawer-open'); });
 
     var small = window.matchMedia('(max-width: 991px)');
     document.addEventListener('click', function (e) {
@@ -126,7 +142,9 @@
         e.stopPropagation(); // stop the template's old menu from opening as well
         showRooms(false);
         drawer.showModal();
+        drawer.getBoundingClientRect(); // start from off screen, then slide in
+        drawer.classList.add('is-in');
         document.documentElement.classList.add('drawer-open');
     }, true);
-    small.addEventListener('change', function () { if (!small.matches && drawer.open) drawer.close(); });
+    small.addEventListener('change', function () { if (!small.matches && drawer.open) { drawer.classList.remove('is-in'); drawer.close(); } });
 })();
