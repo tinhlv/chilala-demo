@@ -32,7 +32,7 @@
 
     <!-- DESIGN SYSTEM (load last) -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" rel="stylesheet">
-    <link href="css/design-system.css?v=80" rel="stylesheet">
+    <link href="css/design-system.css?v=85" rel="stylesheet">
 </head>
 
 <body>
@@ -102,7 +102,7 @@
         <form class="quick-book" action="booking.html#booking_section" method="get" aria-label="Quick booking">
             <label><span class="ms" aria-hidden="true">calendar_month</span><span>Check-in</span><input type="date" name="checkin" id="q-in"></label>
             <label><span class="ms" aria-hidden="true">calendar_month</span><span>Check-out</span><input type="date" name="checkout" id="q-out"></label>
-            <label><span class="ms" aria-hidden="true">bed</span><span>Room type</span><select name="room"><option value="">Any room</option><option value="King Suite Grande">King Suite Grande</option><option value="King Balcony Studio">King Balcony Studio</option><option value="King Picasa Studio">King Picasa Studio</option><option value="Familia Studio">Familia Studio</option><option value="Familia Balcony Lux Studio">Familia Balcony Lux Studio</option><option value="Casa Deluxe Apartment">Casa Deluxe Apartment</option><option value="Casa Pisina Apartment">Casa Pisina Apartment</option></select></label>
+            <label><span class="ms" aria-hidden="true">bed</span><span>Room type</span><select name="room"><option value="">Any room</option><option value="King Suite Grande">King Suite Grande</option><option value="King Balcony Studio">King Balcony Studio</option><option value="Familia Studio">Familia Studio</option><option value="Casa Deluxe Apartment">Casa Deluxe Apartment</option><option value="Familia Balcony Lux Studio">Familia Balcony Lux Studio</option></select></label>
             <label><span class="ms" aria-hidden="true">group</span><span>Adults</span><select name="adults"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
             <label><span class="ms" aria-hidden="true">child_care</span><span>Children</span><select name="children"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
             <button type="submit" class="btn_1">Check availability</button>
@@ -276,14 +276,15 @@
     <script src="js/lang.js?v=28"></script>
     <script src="js/common_scripts.js"></script>
     <script src="js/common_functions.js"></script>
-    <script src="js/motion.js"></script>
+    <script src="js/motion.js?v=2"></script>
+    <script src="js/select-ui.js?v=2"></script>
     <script src="js/about.js?v=3"></script>
     <script src="js/dates.js"></script>
     <script>ChilalaDates(document.getElementById('q-in'), document.getElementById('q-out'));</script>
     <script src="js/booking-ui.js?v=2"></script>
     <script>ChilalaRange(document.getElementById('q-in'), document.getElementById('q-out'));</script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-    <script src="js/room-slider.js?v=9"></script>
+    <script src="js/room-slider.js?v=11"></script>
     <script src="js/mobile-menu.js?v=7"></script>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(f.method==='post'){e.preventDefault();e.stopImmediatePropagation();alert('Bản demo: biểu mẫu chưa gửi email. / Demo only: this form does not send.');}},true);</script>
 </body>

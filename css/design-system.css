@@ -1619,3 +1619,50 @@ dialog.cal{width:100%;max-width:100%;margin:auto 0 0;border-radius:20px 20px 0 0
 @media (max-width:767px){
   .site-footer .row>div:has(>.ft-links){display:none}
 }
+
+/* phones and tablets: native swipe for the room cards */
+.rx .rx-list.rx-native{position:relative;display:flex;align-items:stretch;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:14px max(24px,calc((100% - 460px)/2)) 8px}
+.rx .rx-list.rx-native::-webkit-scrollbar{display:none}
+.rx .rx-list.rx-native .rx-panel{flex:0 0 min(100%,460px);height:auto;padding:0;scroll-snap-align:center;scroll-snap-stop:always}
+.rx .rx-list.rx-native .rx-panel a{display:flex;flex-direction:column;height:100%;transform:none;transition:none;box-shadow:none}
+.rx .rx-list.rx-native .rx-photo{height:clamp(280px,44svh,420px);flex:none}
+.rx .rx-list.rx-native .rx-label{flex:1;justify-content:flex-start}
+.rx .rx-list.rx-native .rx-panel a .rx-photo>.rx-lantern{opacity:1;animation:none;filter:none}
+
+/* back to top: arrow dead centre; on phones it lines up with the right edge of the action bar */
+.to-top{display:flex;align-items:center;justify-content:center;padding:0}
+.to-top svg{display:block;width:22px;height:22px}
+@media (max-width:767px){
+  .to-top{right:12px;width:44px;height:44px;bottom:calc(16px + env(safe-area-inset-bottom))}
+  .has-m-bar .to-top,.has-rm-bar .to-top{bottom:calc(77px + env(safe-area-inset-bottom))}
+}
+
+/* slider arrows: icon dead centre */
+.gm-arrow,.rx-arrow{display:flex!important;align-items:center;justify-content:center;padding:0;line-height:1}
+.gm-arrow svg,.rx-arrow svg{display:block;width:20px;height:20px;flex:none}
+
+/* dropdowns in the site's colours */
+.dd{position:relative;display:block;min-width:0;text-transform:none;letter-spacing:0}
+.quick-book .dd{grid-column:1/-1;margin-top:6px}
+main .dd select.dd-native{position:absolute;inset:auto auto 0 0;width:1px;height:1px;margin:0;padding:0;border:0;opacity:0;pointer-events:none}
+.dd .dd-button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:48px;padding:0 14px;border:1px solid #d9d0b8;border-radius:10px;background:#fff;color:#10211f;font:500 15px/1.4 var(--ds-font-sans);text-align:left}
+.quick-book .dd .dd-button{min-height:46px;font-size:14px}
+.dd .dd-button::after{content:"";flex:none;width:8px;height:8px;margin-top:-4px;border:solid #9a7400;border-width:0 2px 2px 0;rotate:45deg}
+.dd .dd-button[aria-expanded="true"]{border-color:#c8920a;box-shadow:0 0 0 3px rgba(238,177,17,.2)}
+.dd .dd-button[aria-expanded="true"]::after{margin-top:4px;rotate:225deg}
+.dd .dd-button:focus-visible{outline:2px solid #c8920a!important;outline-offset:1px}
+.dd .dd-value{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.dd .dd-button.empty{color:#6b6a62}
+.dd .dd-list{position:absolute;left:0;top:calc(100% + 6px);z-index:40;display:block;min-width:100%;width:max-content;max-width:min(320px,calc(100vw - 48px));max-height:280px;overflow-y:auto;overscroll-behavior:contain;padding:6px;border:1px solid #e8dfc6;border-radius:12px;background:#fff;box-shadow:0 18px 40px -16px rgba(10,51,47,.35);text-align:left}
+.dd .dd-list[hidden]{display:none}
+.dd.up .dd-list{top:auto;bottom:calc(100% + 6px)}
+.dd .dd-option{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:8px 12px;border-radius:8px;color:#24423f;font:500 14px/1.4 var(--ds-font-sans);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dd .dd-option.active,.dd .dd-option:hover{background:#faf4e3}
+.dd .dd-option[aria-selected="true"]{color:#0f4c47;font-weight:700}
+.dd .dd-option[aria-selected="true"]::after{content:"✓";color:#9a7400}
+.quick-book .dd:nth-last-of-type(1) .dd-list{max-width:min(320px,calc(100vw - 48px))}
+.quick-book label:nth-of-type(5) .dd-list,.quick-book label:nth-of-type(2n+5) .dd-list{left:auto;right:0}
+.quick-book:has(.dd-button[aria-expanded="true"]){z-index:35}
+/* the booking bar styles its label text in capitals; the dropdown is not label text */
+main .quick-book label>.dd,main .dd,main .dd *{text-transform:none!important;letter-spacing:normal!important}
+main .quick-book label>.dd{white-space:normal;font-weight:500;line-height:1.4}

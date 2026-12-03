@@ -7,7 +7,8 @@
     top.type = 'button';
     top.className = 'to-top';
     top.setAttribute('aria-label', 'Back to top');
-    top.innerHTML = '<i class="bi bi-arrow-up-short" aria-hidden="true"></i>';
+    // drawn as SVG: an icon-font arrow sits off centre on some phones
+    top.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
     top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); });
     document.body.appendChild(top);
     function toggle() { top.classList.toggle('show', window.scrollY > 600); }

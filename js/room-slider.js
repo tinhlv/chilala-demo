@@ -1,3 +1,9 @@
+// Arrows are drawn as SVG: the text characters sit off centre inside a round button.
+function chevron(d) {
+    return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + d + '"/></svg>';
+}
+var ARROW_PREV = chevron('M19 12H5M11 6l-6 6 6 6'), ARROW_NEXT = chevron('M5 12h14M13 6l6 6-6 6');
+
 // Home hero: a light cross-fade of its own. Only opacity and transform change, so phones keep up,
 // and a photo is decoded before it is shown. It keeps Slick's class names for the styles.
 (function () {
@@ -73,15 +79,37 @@
         dots: false,
         focusOnSelect: true, // clicking a side photo brings it to the middle
         pauseOnHover: true,
-        prevArrow: '<button type="button" class="gm-arrow prev" aria-label="Previous photo">&#8592;</button>',
-        nextArrow: '<button type="button" class="gm-arrow next" aria-label="Next photo">&#8594;</button>'
+        prevArrow: '<button type="button" class="gm-arrow prev" aria-label="Previous photo">' + ARROW_PREV + '</button>',
+        nextArrow: '<button type="button" class="gm-arrow next" aria-label="Next photo">' + ARROW_NEXT + '</button>'
     });
 })(window.jQuery);
 
 // Home "Rooms & Suites"
 (function ($) {
     var list = $('.rx-list');
-    if (!list.length || !$.fn.slick) return; // without Slick the cards stay as a plain list
+    if (!list.length) return;
+    // Phones and tablets: the browser's own swipe with snap points. A script-driven carousel lags under a finger.
+    if (window.matchMedia('(max-width: 991px)').matches) { swipe(list[0]); return; }
+    if (!$.fn.slick) return; // without Slick the cards stay as a plain list
+    function swipe(row) {
+        var cards = Array.prototype.slice.call(row.children), names = Array.prototype.slice.call(document.querySelectorAll('.rx-tabs button'));
+        var current = -1, queued = false;
+        row.classList.add('rx-native');
+        function place(i) { return cards[i].offsetLeft - (row.clientWidth - cards[i].offsetWidth) / 2; }
+        function update() {
+            queued = false;
+            var best = 0;
+            cards.forEach(function (c, i) { if (Math.abs(place(i) - row.scrollLeft) < Math.abs(place(best) - row.scrollLeft)) best = i; });
+            if (best === current) return;
+            current = best;
+            names.forEach(function (b, i) { b.setAttribute('aria-pressed', i === best ? 'true' : 'false'); });
+            var t = names[best];
+            if (t) t.parentNode.scrollTo({ left: t.offsetLeft - (t.parentNode.clientWidth - t.offsetWidth) / 2, behavior: 'smooth' });
+        }
+        row.addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+        names.forEach(function (b, i) { b.addEventListener('click', function () { row.scrollTo({ left: place(i), behavior: 'smooth' }); }); });
+        update();
+    }
     function arrow(cls, label, icon) {
         return '<button type="button" class="rx-arrow ' + cls + '" aria-label="' + label + '">' + icon + '</button>';
     }
@@ -126,8 +154,8 @@
         pauseOnFocus: true,
         focusOnSelect: true,
         dots: false,
-        prevArrow: arrow('prev', 'Previous room', '&#8592;'),
-        nextArrow: arrow('next', 'Next room', '&#8594;'),
+        prevArrow: arrow('prev', 'Previous room', ARROW_PREV),
+        nextArrow: arrow('next', 'Next room', ARROW_NEXT),
         responsive: [
             { breakpoint: 992, settings: { centerPadding: '10%' } },
             { breakpoint: 576, settings: { centerPadding: '20px', arrows: false } }
