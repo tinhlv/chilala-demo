@@ -27,6 +27,7 @@
         walk = document.querySelector('.ab-walk'),
         track = walk && walk.querySelector('.ab-track'),
         drift = document.querySelectorAll('[data-drift]'),
+        hero = document.querySelector('.hero-slider'),
         wide = window.matchMedia('(min-width: 992px) and (min-height: 560px)'),
         distance = 0, queued = false;
 
@@ -55,6 +56,11 @@
             var p = clamp(-walk.getBoundingClientRect().top / distance);
             track.style.transform = 'translate3d(' + (-p * distance) + 'px,0,0)';
             walk.style.setProperty('--p', p.toFixed(3));
+        }
+        // home slider: the photos fall behind the page as it scrolls (starts after a short delay so no edge shows)
+        if (hero) {
+            var lag = Math.max(0, Math.min(window.scrollY - 60, hero.offsetHeight)) * 0.35;
+            hero.querySelectorAll('img').forEach(function (img) { img.style.translate = '0 ' + lag.toFixed(1) + 'px'; });
         }
         drift.forEach(function (el) {
             var b = el.parentNode.getBoundingClientRect();
