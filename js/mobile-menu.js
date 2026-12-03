@@ -1,3 +1,20 @@
+// Phone action bar: call, Zalo and booking are always one tap away.
+(function () {
+    if (/\/booking(\.html)?$/.test(location.pathname)) return; // that page is already the booking form
+    function icon(d) {
+        return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="' + d + '"/></svg>';
+    }
+    var bar = document.createElement('nav');
+    bar.className = 'm-bar';
+    bar.setAttribute('aria-label', 'Quick actions');
+    bar.innerHTML =
+        '<a href="tel:+84909720720">' + icon('M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z') + '<span>Call</span></a>' +
+        '<a href="https://zalo.me/0909720720" target="_blank" rel="noopener">' + icon('M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5') + '<span>Zalo</span></a>' +
+        '<a class="m-book" href="booking.html#booking_section">' + icon('M4 6h16v14H4zM4 10h16M8 3v5M16 3v5') + '<span>Book Now</span></a>';
+    document.body.appendChild(bar);
+    document.documentElement.classList.add('has-m-bar');
+})();
+
 // Phone and tablet menu: a drawer that slides in from the right (own code, no library).
 // Layout: logo + flags + close / title bar / links with icons / contact block pinned at the bottom.
 // <dialog> gives the dimmed backdrop, Escape to close and keeps focus inside the menu.
@@ -73,7 +90,6 @@
         li.appendChild(el);
         main.appendChild(li);
     }
-    addItem('index.html', 'Home');
     Array.prototype.forEach.call(source.children, function (item) {
         if (item.classList.contains('lang-switch')) {
             Array.prototype.forEach.call(item.children, function (b) { langs.appendChild(b.cloneNode(true)); });

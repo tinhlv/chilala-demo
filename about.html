@@ -31,7 +31,7 @@
     <link href="css/custom.css" rel="stylesheet">
 
     <!-- DESIGN SYSTEM (load last) -->
-    <link href="css/design-system.css?v=52" rel="stylesheet">
+    <link href="css/design-system.css?v=57" rel="stylesheet">
 </head>
 
 <body>
@@ -56,7 +56,7 @@
                         <div class="logo_panel"><img src="img/chilala/logo-color.png" width="132" height="52" alt=""></div>
                         <nav id="mainNav">
                             <ul>
-                                <li><a href="about.html" class="animated_link active" aria-current="page">The Hotel</a></li>
+                                <li><a href="index.html" class="animated_link">Home</a></li>
                                 <li><a href="rooms.html" class="animated_link">Accommodation</a></li>
                                 <li><a href="facilities.html" class="animated_link">Services</a></li>
                                 <li><a href="gallery.html" class="animated_link">Gallery</a></li>
@@ -77,94 +77,106 @@
         </div><!-- container -->
     </header><!-- End Header -->
  
-    <main id="main">
+    <main id="main" class="ab">
 
-        <div class="hero page-banner jarallax" data-jarallax data-speed="0.2">
-            <img class="jarallax-img" src="img/chilala/facade-sign.jpg" alt="">
-            <div class="wrapper opacity-mask d-flex align-items-center justify-content-center text-center">
-                <div class="container">
-                    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">&rsaquo;</span><span aria-current="page">The Hotel</span></nav>
-                    <p class="banner-kicker">Hotels &middot; Cafe &middot; Spa</p>
-                    <h1>The Hotel</h1>
+        <section class="ab-hero" aria-labelledby="ab-title">
+            <img src="img/chilala/hero.jpg" alt="" fetchpriority="high">
+            <div class="ab-hero__text">
+                <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">&rsaquo;</span><span aria-current="page">The Hotel</span></nav>
+                <p class="ab-kicker">Hotels &middot; Cafe &middot; Spa</p>
+                <h1 id="ab-title">A courtyard pool at the heart of the house</h1>
+                <p class="ab-addr">60 Hung Vuong, Hoi An</p>
+            </div>
+            <a class="ab-down" href="#about"><span>Discover</span><i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+        </section>
+
+        <section class="ab-intro" id="about">
+            <div class="container">
+                <img class="ab-roof" src="img/chilala/logo-roof.png" alt="">
+                <p class="ab-small">About us</p>
+                <h2 class="visually-hidden">Stay, swim and slow down in Hoi An</h2>
+                <p class="ab-statement"><span class="ab-say">Wake up beside the water, linger over a Vietnamese coffee in the stone garden, and come home to a quiet room. Hotel, cafe and spa under one roof.</span></p>
+                <p class="ab-sign">Enjoy your stay with us</p>
+                <ul class="ab-facts" data-wipe>
+                    <li><strong data-count="5">5</strong><span>room types</span></li>
+                    <li><strong><span data-count="50">50</span> m&sup2;</strong><span>largest apartment</span></li>
+                    <li><strong data-count="1">1</strong><span>courtyard pool</span></li>
+                    <li><strong data-count="3">3</strong><span>in one: hotel, cafe, spa</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="ab-walk" aria-labelledby="ab-walk-title">
+            <div class="ab-pin">
+                <div class="ab-viewport">
+                    <div class="ab-track" tabindex="0" role="region" aria-labelledby="ab-walk-title">
+                        <div class="ab-lead">
+                            <p class="ab-small">A walk through the house</p>
+                            <h2 id="ab-walk-title">From the front door to your room</h2>
+                            <p class="ab-hint">Keep scrolling <i class="bi bi-arrow-right" aria-hidden="true"></i></p>
+                        </div>
+                        <figure class="ab-card tall">
+                            <img src="img/chilala/facade.jpg" alt="Front of Chilala Hoi An on Hung Vuong street" loading="lazy">
+                            <figcaption><span class="ab-no" aria-hidden="true">01</span><h3>The front door</h3><p>White walls, red tiles and a green garden at 60 Hung Vuong.</p></figcaption>
+                        </figure>
+                        <figure class="ab-card">
+                            <img src="img/chilala/reception.jpg" alt="Reception desk" loading="lazy">
+                            <figcaption><span class="ab-no" aria-hidden="true">02</span><h3>Reception</h3><p>Check in, book tickets or rent a car and motorbike.</p></figcaption>
+                        </figure>
+                        <figure class="ab-card">
+                            <img src="img/chilala/hero.jpg" alt="Courtyard swimming pool" loading="lazy">
+                            <figcaption><span class="ab-no" aria-hidden="true">03</span><h3>Courtyard Pool</h3><p>Rooms and apartments are set around the pool in our courtyard.</p></figcaption>
+                        </figure>
+                        <figure class="ab-card">
+                            <img src="img/chilala/cafe-garden.jpg" alt="Tables in the stone garden" loading="lazy">
+                            <figcaption><span class="ab-no" aria-hidden="true">04</span><h3>Pho Xua Cafe</h3><p>Egg coffee, salted coffee, coconut coffee and fresh juice, indoors or in the stone garden.</p></figcaption>
+                        </figure>
+                        <figure class="ab-card">
+                            <img src="img/chilala/breakfast.jpg" alt="Breakfast buffet" loading="lazy">
+                            <figcaption><span class="ab-no" aria-hidden="true">05</span><h3>Breakfast</h3><p>Bread and pastries, eggs, salad, fresh fruit and yogurt, included with your room.</p></figcaption>
+                        </figure>
+                        <figure class="ab-card tall">
+                            <img src="img/chilala/spa.jpg" alt="Relax area with massage chair" loading="lazy">
+                            <figcaption><span class="ab-no" aria-hidden="true">06</span><h3>Spa &amp; Relax</h3><p>Massage and a relax area right in the building.</p></figcaption>
+                        </figure>
+                        <figure class="ab-card">
+                            <img src="img/chilala/lux-1.jpg" alt="Studio with soaking tub" loading="lazy">
+                            <figcaption><span class="ab-no" aria-hidden="true">07</span><h3>Your room</h3><p>Five ways to stay, from a cosy room for two to a two-bedroom apartment for the family.</p></figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="ab-progress" aria-hidden="true"><span></span></div>
+            </div>
+        </section>
+
+        <section class="ab-open" aria-labelledby="ab-open-title">
+            <div class="container">
+                <div class="ab-open__head">
+                    <p class="ab-small">Opening day</p>
+                    <h2 id="ab-open-title">The day we opened our doors</h2>
+                    <p>Lion and dragon dancers filled Hung Vuong street and the courtyard to welcome our first guests.</p>
+                </div>
+                <div class="ab-mosaic">
+                    <figure class="a" data-wipe><img src="img/chilala/opening-2.jpg" alt="Lion dancers beside the courtyard pool" loading="lazy"></figure>
+                    <figure class="b" data-wipe><img src="img/chilala/opening-3.jpg" alt="Dragon dance in front of the hotel" loading="lazy"></figure>
+                    <figure class="c" data-wipe><img src="img/chilala/opening-5.jpg" alt="Group photo with the lion dancers" loading="lazy"></figure>
+                    <figure class="d" data-wipe><img src="img/chilala/opening-6.jpg" alt="Our team at the cafe counter" loading="lazy"></figure>
+                </div>
+                <p class="text-center mb-0"><a class="btn_1 outline" href="gallery.html">View the gallery</a></p>
+            </div>
+        </section>
+
+        <section class="ab-cta" aria-labelledby="ab-cta-title">
+            <img data-drift="-60" src="img/chilala/pool-terrace.jpg" alt="" loading="lazy">
+            <div class="ab-cta__text">
+                <p class="ab-small">Breakfast &amp; VAT included</p>
+                <h2 id="ab-cta-title">Your room by the pool is waiting</h2>
+                <div class="ab-cta__go">
+                    <a class="ab-btn" href="booking.html#booking_section">Book Now</a>
+                    <a class="ab-btn ghost" href="tel:+84909720720"><span class="ms" aria-hidden="true">call</span>0909.720.720</a>
                 </div>
             </div>
-        </div>
-
-        <div class="bg_white" id="about">
-            <div class="container band">
-                <div class="row justify-content-between flex-lg-row-reverse align-items-center">
-                    <div class="col-lg-5">
-                        <div class="parallax_wrapper">
-                            <img src="img/chilala/facade.jpg" alt="Front of Chilala Hoi An" class="img-fluid rounded-img">
-                            <div data-cue="slideInUp" class="img_over"><span data-jarallax-element="-30"><img src="img/chilala/reception.jpg" alt="Reception desk" class="rounded-img"></span></div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="intro">
-                            <div class="title">
-                                <small>About us</small>
-                                <h2>Stay, swim and slow down in Hoi An</h2>
-                            </div>
-                            <p class="lead">Hotel, cafe and spa under one roof at 60 Hung Vuong.</p>
-                            <p>Rooms and apartments sit around a courtyard pool, with Pho Xua Cafe, a billiards table and a relax area downstairs. Every room rate includes breakfast and VAT.</p>
-                            <p><em>Enjoy your stay with us</em></p>
-                        </div>
-                    </div>
-                </div>
-                <!-- /Row -->
-                </div>
-            <div class="container band band--cream">
-                <div class="row g-4">
-                    <div class="col-lg-3 col-md-6">
-                        <div class="box_facilities no-border" data-cue="slideInUp">
-                            <span class="ms" aria-hidden="true">pool</span>
-                            <h3>Courtyard Pool</h3>
-                            <p>Sun loungers and shaded seating beside the water.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="box_facilities no-border" data-cue="slideInUp">
-                            <span class="ms" aria-hidden="true">local_cafe</span>
-                            <h3>Pho Xua Cafe</h3>
-                            <p>Vietnamese coffee, espresso, tea and fresh juice.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="box_facilities no-border" data-cue="slideInUp">
-                            <span class="ms" aria-hidden="true">restaurant</span>
-                            <h3>Breakfast Included</h3>
-                            <p>A buffet with bread, eggs, salad and fruit.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="box_facilities no-border" data-cue="slideInUp">
-                            <span class="ms" aria-hidden="true">spa</span>
-                            <h3>Spa &amp; Relax</h3>
-                            <p>Massage and a quiet relax area on site.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- /Row -->
-            </div>
-        </div>
-        <!-- /About  -->
-
-        <div class="bg_white about-pool">
-            <div class="pinned-image pinned-image--medium">
-                <div class="pinned-image__container">
-                    <img src="img/chilala/pool-chairs.jpg" alt="">
-                    <div class="pinned-image__container-overlay"></div>
-                </div>
-                <div class="pinned_over_content">
-                    <div class="title white">
-                        <small data-cue="slideInUp" data-delay="200">By the water</small>
-                        <h2 data-cue="slideInUp" data-delay="300">Your courtyard<br> pool in Hoi An</h2>
-                    </div>
-                </div>
-            </div>
-            <!-- /pinned content -->
-        </div>
-        <!-- /bg_white-->
+        </section>
     </main>
 
         <footer class="site-footer">
@@ -189,14 +201,15 @@
                 <div class="col-lg-3"><ul class="ft-links"><li><a href="index.html">Home</a></li><li><a href="about.html">The Hotel</a></li><li><a href="rooms.html">Accommodation</a></li><li><a href="facilities.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Travel Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="booking.html">Booking</a></li></ul></div>
             </div>
         </div>
-        <p class="site-credit">&copy; Chilala Hoi An</p>
+        <p class="site-credit">&copy; <span class="year">2026</span> <span>Chilala Hoi An. All rights reserved.</span></p>
     </footer>
 
-    <script src="js/lang.js?v=20"></script>
+    <script src="js/lang.js?v=24"></script>
     <script src="js/common_scripts.js"></script>
     <script src="js/common_functions.js"></script>
     <script src="js/motion.js"></script>
-    <script src="js/mobile-menu.js?v=4"></script>
+    <script src="js/about.js?v=1"></script>
+    <script src="js/mobile-menu.js?v=6"></script>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(f.method==='post'){e.preventDefault();e.stopImmediatePropagation();alert('Bản demo: biểu mẫu chưa gửi email. / Demo only: this form does not send.');}},true);</script>
 </body>
 </html>

@@ -32,7 +32,7 @@
 
     <!-- DESIGN SYSTEM (load last) -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" rel="stylesheet">
-    <link href="css/design-system.css?v=52" rel="stylesheet">
+    <link href="css/design-system.css?v=57" rel="stylesheet">
 </head>
 
 <body>
@@ -57,7 +57,7 @@
                         <div class="logo_panel"><img src="img/chilala/logo-color.png" width="132" height="52" alt=""></div>
                         <nav id="mainNav">
                             <ul>
-                                <li><a href="about.html" class="animated_link">The Hotel</a></li>
+                                <li><a href="index.html" class="animated_link active" aria-current="page">Home</a></li>
                                 <li><a href="rooms.html" class="animated_link">Accommodation</a></li>
                                 <li><a href="facilities.html" class="animated_link">Services</a></li>
                                 <li><a href="gallery.html" class="animated_link">Gallery</a></li>
@@ -167,8 +167,8 @@
                 </div>
                 <div class="col-lg-6">
                     <div class="intro-photos">
-                        <img src="img/chilala/cafe-garden.jpg" alt="The stone garden at Pho Xua Cafe" loading="lazy">
-                        <img src="img/chilala/photos/suite/01-m.jpg" alt="King Suite Grande bedroom" loading="lazy">
+                        <figure class="ip-main" data-wipe><img data-drift="30" src="img/chilala/cafe-garden.jpg" alt="The stone garden at Pho Xua Cafe" loading="lazy"><figcaption>Pho Xua Cafe</figcaption></figure>
+                        <figure class="ip-over" data-wipe><img src="img/chilala/photos/suite/01-m.jpg" alt="King Suite Grande bedroom" loading="lazy"><figcaption>King Suite Grande</figcaption></figure>
                     </div>
                 </div>
             </div>
@@ -242,18 +242,19 @@
                 <div class="col-lg-3"><ul class="ft-links"><li><a href="index.html">Home</a></li><li><a href="about.html">The Hotel</a></li><li><a href="rooms.html">Accommodation</a></li><li><a href="facilities.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Travel Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="booking.html">Booking</a></li></ul></div>
             </div>
         </div>
-        <p class="site-credit">&copy; Chilala Hoi An</p>
+        <p class="site-credit">&copy; <span class="year">2026</span> <span>Chilala Hoi An. All rights reserved.</span></p>
     </footer>
 
-    <script src="js/lang.js?v=20"></script>
+    <script src="js/lang.js?v=24"></script>
     <script src="js/common_scripts.js"></script>
     <script src="js/common_functions.js"></script>
     <script src="js/motion.js"></script>
+    <script src="js/about.js?v=1"></script>
     <script src="js/dates.js"></script>
     <script>ChilalaDates(document.getElementById('q-in'), document.getElementById('q-out'));</script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
     <script src="js/room-slider.js?v=6"></script>
-    <script src="js/mobile-menu.js?v=4"></script>
+    <script src="js/mobile-menu.js?v=6"></script>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(f.method==='post'){e.preventDefault();e.stopImmediatePropagation();alert('Bản demo: biểu mẫu chưa gửi email. / Demo only: this form does not send.');}},true);</script>
 </body>
 </html>
