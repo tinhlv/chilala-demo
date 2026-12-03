@@ -31,7 +31,7 @@
     <link href="css/custom.css" rel="stylesheet">
 
     <!-- DESIGN SYSTEM (load last) -->
-    <link href="css/design-system.css?v=40" rel="stylesheet">
+    <link href="css/design-system.css?v=44" rel="stylesheet">
 </head>
 
 <body>
@@ -90,45 +90,17 @@
             </div>
         </div>
 
-        <div class="rooms-section band--cream" id="rooms">
+        <div class="mz-intro" id="rooms">
+            <div class="room-heading"><small>Our rooms</small><h2>Choose your room</h2></div>
+        </div>
+        <nav class="mz-nav" aria-label="Room types"><div class="container"><a href="#suite"><span class="room-name">King Suite Grande</span><span class="room-rate">750,000 VND</span></a><a href="#balcony"><span class="room-name">King Balcony Studio</span><span class="room-rate">900,000 VND</span></a><a href="#family"><span class="room-name">Familia Studio</span><span class="room-rate">2,000,000 VND</span></a><a href="#casa"><span class="room-name">Casa Deluxe Apartment</span><span class="room-rate">2,800,000 VND</span></a><a href="#lux"><span class="room-name">Familia Balcony Lux Studio</span><span class="room-rate">2,400,000 VND</span></a></div></nav>
+        <section class="mz-room" id="suite" aria-label="King Suite Grande">
             <div class="container">
-            <div class="room-heading">
-                <small>Our rooms</small>
-                <h2>Choose your room</h2>
-            </div>
-            <div id="roomSlider" class="carousel room-slider" data-bs-interval="false" aria-roledescription="carousel" aria-label="Room types">
-                <div class="carousel-indicators room-tabs">
-                    <button type="button" data-bs-target="#roomSlider" data-bs-slide-to="0" class="active" aria-current="true">
-                        <span class="room-name">King Suite Grande</span>
-                        <span class="room-rate">750,000 VND</span>
-                    </button>
-                    <button type="button" data-bs-target="#roomSlider" data-bs-slide-to="1">
-                        <span class="room-name">King Balcony Studio</span>
-                        <span class="room-rate">900,000 VND</span>
-                    </button>
-                    <button type="button" data-bs-target="#roomSlider" data-bs-slide-to="2">
-                        <span class="room-name">Familia Studio</span>
-                        <span class="room-rate">2,000,000 VND</span>
-                    </button>
-                    <button type="button" data-bs-target="#roomSlider" data-bs-slide-to="3">
-                        <span class="room-name">Casa Deluxe Apartment</span>
-                        <span class="room-rate">2,800,000 VND</span>
-                    </button>
-                    <button type="button" data-bs-target="#roomSlider" data-bs-slide-to="4">
-                        <span class="room-name">Familia Balcony Lux Studio</span>
-                        <span class="room-rate">2,400,000 VND</span>
-                    </button>
-                </div>
-                <div class="room-stage">
-                    <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <div class="row g-0">
-                            <div class="col-lg-8 room-media">
-                                <div class="room-photos rphotos"><a class="rp-main" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/01.jpg" aria-label="King Suite Grande, photo 1"><img src="img/chilala/photos/suite/01.jpg" alt="King Suite Grande"><span class="rp-count"><span class="ms" aria-hidden="true">photo_library</span>8 photos</span></a><div class="rp-strip"><a data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/02.jpg" aria-label="King Suite Grande, photo 2"><img src="img/chilala/photos/suite/02-t.jpg" width="560" height="373" alt="King Suite Grande, photo 2" loading="lazy"></a><a data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/03.jpg" aria-label="King Suite Grande, photo 3"><img src="img/chilala/photos/suite/03-t.jpg" width="560" height="373" alt="King Suite Grande, photo 3" loading="lazy"></a><a data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/04.jpg" aria-label="King Suite Grande, photo 4"><img src="img/chilala/photos/suite/04-t.jpg" width="560" height="373" alt="King Suite Grande, photo 4" loading="lazy"></a><a data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/05.jpg" aria-label="King Suite Grande, photo 5"><img src="img/chilala/photos/suite/05-t.jpg" width="560" height="373" alt="King Suite Grande, photo 5" loading="lazy"></a><a data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/06.jpg" aria-label="King Suite Grande, photo 6"><img src="img/chilala/photos/suite/06-t.jpg" width="560" height="373" alt="King Suite Grande, photo 6" loading="lazy"></a><a data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/07.jpg" aria-label="King Suite Grande, photo 7"><img src="img/chilala/photos/suite/07-t.jpg" width="560" height="373" alt="King Suite Grande, photo 7" loading="lazy"></a><a data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/08.jpg" aria-label="King Suite Grande, photo 8"><img src="img/chilala/photos/suite/08-t.jpg" width="560" height="373" alt="King Suite Grande, photo 8" loading="lazy"></a></div></div>
-                            </div>
-                            <div class="col-lg-4 d-flex">
-                                <div class="room-info">
-                                    <h3>King Suite Grande</h3>
+                <div class="mz-grid">
+                    <div class="mz-photos"><a class="mz-main" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/01.jpg" aria-label="King Suite Grande, photo 1"><img src="img/chilala/photos/suite/01.jpg" alt="King Suite Grande, photo 1" loading="lazy"></a><a class="mz-side" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/02.jpg" aria-label="King Suite Grande, photo 2"><img src="img/chilala/photos/suite/02.jpg" alt="King Suite Grande, photo 2" loading="lazy"></a><a class="mz-side" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/03.jpg" aria-label="King Suite Grande, photo 3"><img src="img/chilala/photos/suite/03.jpg" alt="King Suite Grande, photo 3" loading="lazy"><span class="mz-more"><span class="ms" aria-hidden="true">photo_library</span><span>8 photos</span></span></a><a class="mz-hidden" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/04.jpg" aria-label="King Suite Grande, photo 4"></a><a class="mz-hidden" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/05.jpg" aria-label="King Suite Grande, photo 5"></a><a class="mz-hidden" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/06.jpg" aria-label="King Suite Grande, photo 6"></a><a class="mz-hidden" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/07.jpg" aria-label="King Suite Grande, photo 7"></a><a class="mz-hidden" data-fslightbox="room_suite" data-type="image" href="img/chilala/photos/suite/08.jpg" aria-label="King Suite Grande, photo 8"></a></div>
+                    <div class="room-info mz-info">
+                        <span class="mz-num" aria-hidden="true">01</span>
+                        <h3>King Suite Grande</h3>
                                     <p class="room-desc">Window, sofa and minibar.</p>
                                     <dl class="room-specs">
                                         <div><dt><span class="ms" aria-hidden="true">square_foot</span>Size</dt><dd>25 m&sup2;</dd></div>
@@ -137,18 +109,17 @@
                                     </dl><div class="room-highlights"><h4>Highlights</h4><ul><li><span class="ms" aria-hidden="true">ac_unit</span><span>Air conditioning</span></li><li><span class="ms" aria-hidden="true">tv</span><span>Smart TV</span></li><li><span class="ms" aria-hidden="true">kitchen</span><span>Minibar fridge</span></li><li><span class="ms" aria-hidden="true">weekend</span><span>Sofa corner</span></li><li><span class="ms" aria-hidden="true">checkroom</span><span>Open wardrobe</span></li><li><span class="ms" aria-hidden="true">shower</span><span>Private shower room</span></li><li><span class="ms" aria-hidden="true">window</span><span>Window</span></li></ul><p><span class="ms" aria-hidden="true">restaurant</span>Every rate includes breakfast and VAT</p></div>
                                     <p class="room-price"><strong>750,000</strong> VND / night</p>
                                     <a href="booking.html?room=King%20Suite%20Grande#booking_section" class="room-cta">Book this room</a>
-                                </div>
-                            </div>
-                        </div>
                     </div>
-                    <div class="carousel-item">
-                        <div class="row g-0">
-                            <div class="col-lg-8 room-media">
-                                <div class="room-photos rphotos"><a class="rp-main" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/01.jpg" aria-label="King Balcony Studio, photo 1"><img src="img/chilala/photos/balcony/01.jpg" alt="King Balcony Studio"><span class="rp-count"><span class="ms" aria-hidden="true">photo_library</span>13 photos</span></a><div class="rp-strip"><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/02.jpg" aria-label="King Balcony Studio, photo 2"><img src="img/chilala/photos/balcony/02-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 2" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/03.jpg" aria-label="King Balcony Studio, photo 3"><img src="img/chilala/photos/balcony/03-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 3" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/04.jpg" aria-label="King Balcony Studio, photo 4"><img src="img/chilala/photos/balcony/04-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 4" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/05.jpg" aria-label="King Balcony Studio, photo 5"><img src="img/chilala/photos/balcony/05-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 5" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/06.jpg" aria-label="King Balcony Studio, photo 6"><img src="img/chilala/photos/balcony/06-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 6" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/07.jpg" aria-label="King Balcony Studio, photo 7"><img src="img/chilala/photos/balcony/07-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 7" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/08.jpg" aria-label="King Balcony Studio, photo 8"><img src="img/chilala/photos/balcony/08-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 8" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/09.jpg" aria-label="King Balcony Studio, photo 9"><img src="img/chilala/photos/balcony/09-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 9" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/10.jpg" aria-label="King Balcony Studio, photo 10"><img src="img/chilala/photos/balcony/10-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 10" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/11.jpg" aria-label="King Balcony Studio, photo 11"><img src="img/chilala/photos/balcony/11-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 11" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/12.jpg" aria-label="King Balcony Studio, photo 12"><img src="img/chilala/photos/balcony/12-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 12" loading="lazy"></a><a data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/13.jpg" aria-label="King Balcony Studio, photo 13"><img src="img/chilala/photos/balcony/13-t.jpg" width="560" height="373" alt="King Balcony Studio, photo 13" loading="lazy"></a></div></div>
-                            </div>
-                            <div class="col-lg-4 d-flex">
-                                <div class="room-info">
-                                    <h3>King Balcony Studio</h3>
+                </div>
+            </div>
+        </section>
+        <section class="mz-room mz-room--alt band--cream" id="balcony" aria-label="King Balcony Studio">
+            <div class="container">
+                <div class="mz-grid">
+                    <div class="mz-photos"><a class="mz-main" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/01.jpg" aria-label="King Balcony Studio, photo 1"><img src="img/chilala/photos/balcony/01.jpg" alt="King Balcony Studio, photo 1" loading="lazy"></a><a class="mz-side" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/02.jpg" aria-label="King Balcony Studio, photo 2"><img src="img/chilala/photos/balcony/02.jpg" alt="King Balcony Studio, photo 2" loading="lazy"></a><a class="mz-side" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/03.jpg" aria-label="King Balcony Studio, photo 3"><img src="img/chilala/photos/balcony/03.jpg" alt="King Balcony Studio, photo 3" loading="lazy"><span class="mz-more"><span class="ms" aria-hidden="true">photo_library</span><span>13 photos</span></span></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/04.jpg" aria-label="King Balcony Studio, photo 4"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/05.jpg" aria-label="King Balcony Studio, photo 5"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/06.jpg" aria-label="King Balcony Studio, photo 6"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/07.jpg" aria-label="King Balcony Studio, photo 7"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/08.jpg" aria-label="King Balcony Studio, photo 8"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/09.jpg" aria-label="King Balcony Studio, photo 9"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/10.jpg" aria-label="King Balcony Studio, photo 10"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/11.jpg" aria-label="King Balcony Studio, photo 11"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/12.jpg" aria-label="King Balcony Studio, photo 12"></a><a class="mz-hidden" data-fslightbox="room_balcony" data-type="image" href="img/chilala/photos/balcony/13.jpg" aria-label="King Balcony Studio, photo 13"></a></div>
+                    <div class="room-info mz-info">
+                        <span class="mz-num" aria-hidden="true">02</span>
+                        <h3>King Balcony Studio</h3>
                                     <p class="room-desc">Window, balcony, kitchen, work desk and outdoor bench seating.</p>
                                     <dl class="room-specs">
                                         <div><dt><span class="ms" aria-hidden="true">square_foot</span>Size</dt><dd>20 m&sup2;</dd></div>
@@ -157,18 +128,17 @@
                                     </dl><div class="room-highlights"><h4>Highlights</h4><ul><li><span class="ms" aria-hidden="true">balcony</span><span>Private balcony</span></li><li><span class="ms" aria-hidden="true">countertops</span><span>Kitchenette</span></li><li><span class="ms" aria-hidden="true">kitchen</span><span>Minibar fridge</span></li><li><span class="ms" aria-hidden="true">ac_unit</span><span>Air conditioning</span></li><li><span class="ms" aria-hidden="true">tv</span><span>Smart TV</span></li><li><span class="ms" aria-hidden="true">desk</span><span>Work desk</span></li></ul><p><span class="ms" aria-hidden="true">restaurant</span>Every rate includes breakfast and VAT</p></div>
                                     <p class="room-price"><strong>900,000</strong> VND / night</p>
                                     <a href="booking.html?room=King%20Balcony%20Studio#booking_section" class="room-cta">Book this room</a>
-                                </div>
-                            </div>
-                        </div>
                     </div>
-                    <div class="carousel-item">
-                        <div class="row g-0">
-                            <div class="col-lg-8 room-media">
-                                <div class="room-photos rphotos"><a class="rp-main" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/01.jpg" aria-label="Familia Studio, photo 1"><img src="img/chilala/photos/family/01.jpg" alt="Familia Studio"><span class="rp-count"><span class="ms" aria-hidden="true">photo_library</span>11 photos</span></a><div class="rp-strip"><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/02.jpg" aria-label="Familia Studio, photo 2"><img src="img/chilala/photos/family/02-t.jpg" width="560" height="373" alt="Familia Studio, photo 2" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/03.jpg" aria-label="Familia Studio, photo 3"><img src="img/chilala/photos/family/03-t.jpg" width="560" height="373" alt="Familia Studio, photo 3" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/04.jpg" aria-label="Familia Studio, photo 4"><img src="img/chilala/photos/family/04-t.jpg" width="560" height="373" alt="Familia Studio, photo 4" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/05.jpg" aria-label="Familia Studio, photo 5"><img src="img/chilala/photos/family/05-t.jpg" width="560" height="373" alt="Familia Studio, photo 5" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/06.jpg" aria-label="Familia Studio, photo 6"><img src="img/chilala/photos/family/06-t.jpg" width="560" height="373" alt="Familia Studio, photo 6" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/07.jpg" aria-label="Familia Studio, photo 7"><img src="img/chilala/photos/family/07-t.jpg" width="560" height="373" alt="Familia Studio, photo 7" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/08.jpg" aria-label="Familia Studio, photo 8"><img src="img/chilala/photos/family/08-t.jpg" width="560" height="373" alt="Familia Studio, photo 8" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/09.jpg" aria-label="Familia Studio, photo 9"><img src="img/chilala/photos/family/09-t.jpg" width="560" height="373" alt="Familia Studio, photo 9" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/10.jpg" aria-label="Familia Studio, photo 10"><img src="img/chilala/photos/family/10-t.jpg" width="560" height="373" alt="Familia Studio, photo 10" loading="lazy"></a><a data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/11.jpg" aria-label="Familia Studio, photo 11"><img src="img/chilala/photos/family/11-t.jpg" width="560" height="373" alt="Familia Studio, photo 11" loading="lazy"></a></div></div>
-                            </div>
-                            <div class="col-lg-4 d-flex">
-                                <div class="room-info">
-                                    <h3>Familia Studio</h3>
+                </div>
+            </div>
+        </section>
+        <section class="mz-room" id="family" aria-label="Familia Studio">
+            <div class="container">
+                <div class="mz-grid">
+                    <div class="mz-photos"><a class="mz-main" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/01.jpg" aria-label="Familia Studio, photo 1"><img src="img/chilala/photos/family/01.jpg" alt="Familia Studio, photo 1" loading="lazy"></a><a class="mz-side" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/02.jpg" aria-label="Familia Studio, photo 2"><img src="img/chilala/photos/family/02.jpg" alt="Familia Studio, photo 2" loading="lazy"></a><a class="mz-side" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/03.jpg" aria-label="Familia Studio, photo 3"><img src="img/chilala/photos/family/03.jpg" alt="Familia Studio, photo 3" loading="lazy"><span class="mz-more"><span class="ms" aria-hidden="true">photo_library</span><span>11 photos</span></span></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/04.jpg" aria-label="Familia Studio, photo 4"></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/05.jpg" aria-label="Familia Studio, photo 5"></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/06.jpg" aria-label="Familia Studio, photo 6"></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/07.jpg" aria-label="Familia Studio, photo 7"></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/08.jpg" aria-label="Familia Studio, photo 8"></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/09.jpg" aria-label="Familia Studio, photo 9"></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/10.jpg" aria-label="Familia Studio, photo 10"></a><a class="mz-hidden" data-fslightbox="room_family" data-type="image" href="img/chilala/photos/family/11.jpg" aria-label="Familia Studio, photo 11"></a></div>
+                    <div class="room-info mz-info">
+                        <span class="mz-num" aria-hidden="true">03</span>
+                        <h3>Familia Studio</h3>
                                     <p class="room-desc">Window, kitchen and minibar.</p>
                                     <dl class="room-specs">
                                         <div><dt><span class="ms" aria-hidden="true">square_foot</span>Size</dt><dd>24 m&sup2;</dd></div>
@@ -177,18 +147,17 @@
                                     </dl><div class="room-highlights"><h4>Highlights</h4><ul><li><span class="ms" aria-hidden="true">bed</span><span>Two large beds</span></li><li><span class="ms" aria-hidden="true">countertops</span><span>Kitchenette</span></li><li><span class="ms" aria-hidden="true">kitchen</span><span>Minibar fridge</span></li><li><span class="ms" aria-hidden="true">tv</span><span>TV</span></li><li><span class="ms" aria-hidden="true">weekend</span><span>Sofa</span></li><li><span class="ms" aria-hidden="true">shower</span><span>Private shower room</span></li><li><span class="ms" aria-hidden="true">ac_unit</span><span>Air conditioning</span></li></ul><p><span class="ms" aria-hidden="true">restaurant</span>Every rate includes breakfast and VAT</p></div>
                                     <p class="room-price"><strong>2,000,000</strong> VND / night</p>
                                     <a href="booking.html?room=Familia%20Studio#booking_section" class="room-cta">Book this room</a>
-                                </div>
-                            </div>
-                        </div>
                     </div>
-                    <div class="carousel-item">
-                        <div class="row g-0">
-                            <div class="col-lg-8 room-media">
-                                <div class="room-photos rphotos"><a class="rp-main" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/01.jpg" aria-label="Casa Deluxe Apartment, photo 1"><img src="img/chilala/photos/casa/01.jpg" alt="Casa Deluxe Apartment"><span class="rp-count"><span class="ms" aria-hidden="true">photo_library</span>22 photos</span></a><div class="rp-strip"><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/02.jpg" aria-label="Casa Deluxe Apartment, photo 2"><img src="img/chilala/photos/casa/02-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 2" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/03.jpg" aria-label="Casa Deluxe Apartment, photo 3"><img src="img/chilala/photos/casa/03-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 3" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/04.jpg" aria-label="Casa Deluxe Apartment, photo 4"><img src="img/chilala/photos/casa/04-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 4" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/05.jpg" aria-label="Casa Deluxe Apartment, photo 5"><img src="img/chilala/photos/casa/05-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 5" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/06.jpg" aria-label="Casa Deluxe Apartment, photo 6"><img src="img/chilala/photos/casa/06-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 6" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/07.jpg" aria-label="Casa Deluxe Apartment, photo 7"><img src="img/chilala/photos/casa/07-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 7" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/08.jpg" aria-label="Casa Deluxe Apartment, photo 8"><img src="img/chilala/photos/casa/08-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 8" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/09.jpg" aria-label="Casa Deluxe Apartment, photo 9"><img src="img/chilala/photos/casa/09-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 9" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/10.jpg" aria-label="Casa Deluxe Apartment, photo 10"><img src="img/chilala/photos/casa/10-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 10" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/11.jpg" aria-label="Casa Deluxe Apartment, photo 11"><img src="img/chilala/photos/casa/11-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 11" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/12.jpg" aria-label="Casa Deluxe Apartment, photo 12"><img src="img/chilala/photos/casa/12-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 12" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/13.jpg" aria-label="Casa Deluxe Apartment, photo 13"><img src="img/chilala/photos/casa/13-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 13" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/14.jpg" aria-label="Casa Deluxe Apartment, photo 14"><img src="img/chilala/photos/casa/14-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 14" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/15.jpg" aria-label="Casa Deluxe Apartment, photo 15"><img src="img/chilala/photos/casa/15-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 15" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/16.jpg" aria-label="Casa Deluxe Apartment, photo 16"><img src="img/chilala/photos/casa/16-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 16" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/17.jpg" aria-label="Casa Deluxe Apartment, photo 17"><img src="img/chilala/photos/casa/17-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 17" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/18.jpg" aria-label="Casa Deluxe Apartment, photo 18"><img src="img/chilala/photos/casa/18-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 18" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/19.jpg" aria-label="Casa Deluxe Apartment, photo 19"><img src="img/chilala/photos/casa/19-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 19" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/20.jpg" aria-label="Casa Deluxe Apartment, photo 20"><img src="img/chilala/photos/casa/20-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 20" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/21.jpg" aria-label="Casa Deluxe Apartment, photo 21"><img src="img/chilala/photos/casa/21-t.jpg" width="560" height="373" alt="Casa Deluxe Apartment, photo 21" loading="lazy"></a><a data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/22.jpg" aria-label="Casa Deluxe Apartment, photo 22"><img src="img/chilala/photos/casa/22-t.jpg" width="373" height="560" alt="Casa Deluxe Apartment, photo 22" loading="lazy"></a></div></div>
-                            </div>
-                            <div class="col-lg-4 d-flex">
-                                <div class="room-info">
-                                    <h3>Casa Deluxe Apartment</h3>
+                </div>
+            </div>
+        </section>
+        <section class="mz-room mz-room--alt band--cream" id="casa" aria-label="Casa Deluxe Apartment">
+            <div class="container">
+                <div class="mz-grid">
+                    <div class="mz-photos"><a class="mz-main" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/01.jpg" aria-label="Casa Deluxe Apartment, photo 1"><img src="img/chilala/photos/casa/01.jpg" alt="Casa Deluxe Apartment, photo 1" loading="lazy"></a><a class="mz-side" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/02.jpg" aria-label="Casa Deluxe Apartment, photo 2"><img src="img/chilala/photos/casa/02.jpg" alt="Casa Deluxe Apartment, photo 2" loading="lazy"></a><a class="mz-side" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/03.jpg" aria-label="Casa Deluxe Apartment, photo 3"><img src="img/chilala/photos/casa/03.jpg" alt="Casa Deluxe Apartment, photo 3" loading="lazy"><span class="mz-more"><span class="ms" aria-hidden="true">photo_library</span><span>22 photos</span></span></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/04.jpg" aria-label="Casa Deluxe Apartment, photo 4"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/05.jpg" aria-label="Casa Deluxe Apartment, photo 5"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/06.jpg" aria-label="Casa Deluxe Apartment, photo 6"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/07.jpg" aria-label="Casa Deluxe Apartment, photo 7"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/08.jpg" aria-label="Casa Deluxe Apartment, photo 8"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/09.jpg" aria-label="Casa Deluxe Apartment, photo 9"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/10.jpg" aria-label="Casa Deluxe Apartment, photo 10"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/11.jpg" aria-label="Casa Deluxe Apartment, photo 11"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/12.jpg" aria-label="Casa Deluxe Apartment, photo 12"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/13.jpg" aria-label="Casa Deluxe Apartment, photo 13"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/14.jpg" aria-label="Casa Deluxe Apartment, photo 14"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/15.jpg" aria-label="Casa Deluxe Apartment, photo 15"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/16.jpg" aria-label="Casa Deluxe Apartment, photo 16"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/17.jpg" aria-label="Casa Deluxe Apartment, photo 17"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/18.jpg" aria-label="Casa Deluxe Apartment, photo 18"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/19.jpg" aria-label="Casa Deluxe Apartment, photo 19"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/20.jpg" aria-label="Casa Deluxe Apartment, photo 20"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/21.jpg" aria-label="Casa Deluxe Apartment, photo 21"></a><a class="mz-hidden" data-fslightbox="room_casa" data-type="image" href="img/chilala/photos/casa/22.jpg" aria-label="Casa Deluxe Apartment, photo 22"></a></div>
+                    <div class="room-info mz-info">
+                        <span class="mz-num" aria-hidden="true">04</span>
+                        <h3>Casa Deluxe Apartment</h3>
                                     <p class="room-desc">Window, living room, kitchen, sofa and minibar.</p>
                                     <dl class="room-specs">
                                         <div><dt><span class="ms" aria-hidden="true">square_foot</span>Size</dt><dd>50 m&sup2;</dd></div>
@@ -197,18 +166,17 @@
                                     </dl><div class="room-highlights"><h4>Highlights</h4><ul><li><span class="ms" aria-hidden="true">apartment</span><span>2 bedrooms</span></li><li><span class="ms" aria-hidden="true">weekend</span><span>Living room with sofa</span></li><li><span class="ms" aria-hidden="true">countertops</span><span>Kitchen</span></li><li><span class="ms" aria-hidden="true">kitchen</span><span>Minibar fridge</span></li><li><span class="ms" aria-hidden="true">tv</span><span>TVs</span></li><li><span class="ms" aria-hidden="true">mode_fan</span><span>Ceiling fan</span></li><li><span class="ms" aria-hidden="true">ac_unit</span><span>Air conditioning</span></li><li><span class="ms" aria-hidden="true">shower</span><span>Private shower room</span></li></ul><p><span class="ms" aria-hidden="true">restaurant</span>Every rate includes breakfast and VAT</p></div>
                                     <p class="room-price"><strong>2,800,000</strong> VND / night</p>
                                     <a href="booking.html?room=Casa%20Deluxe%20Apartment#booking_section" class="room-cta">Book this room</a>
-                                </div>
-                            </div>
-                        </div>
                     </div>
-                    <div class="carousel-item">
-                        <div class="row g-0">
-                            <div class="col-lg-8 room-media">
-                                <div class="room-photos rphotos"><a class="rp-main" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/01.jpg" aria-label="Familia Balcony Lux Studio, photo 1"><img src="img/chilala/photos/lux/01.jpg" alt="Familia Balcony Lux Studio"><span class="rp-count"><span class="ms" aria-hidden="true">photo_library</span>9 photos</span></a><div class="rp-strip"><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/02.jpg" aria-label="Familia Balcony Lux Studio, photo 2"><img src="img/chilala/photos/lux/02-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 2" loading="lazy"></a><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/03.jpg" aria-label="Familia Balcony Lux Studio, photo 3"><img src="img/chilala/photos/lux/03-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 3" loading="lazy"></a><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/04.jpg" aria-label="Familia Balcony Lux Studio, photo 4"><img src="img/chilala/photos/lux/04-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 4" loading="lazy"></a><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/05.jpg" aria-label="Familia Balcony Lux Studio, photo 5"><img src="img/chilala/photos/lux/05-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 5" loading="lazy"></a><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/06.jpg" aria-label="Familia Balcony Lux Studio, photo 6"><img src="img/chilala/photos/lux/06-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 6" loading="lazy"></a><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/07.jpg" aria-label="Familia Balcony Lux Studio, photo 7"><img src="img/chilala/photos/lux/07-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 7" loading="lazy"></a><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/08.jpg" aria-label="Familia Balcony Lux Studio, photo 8"><img src="img/chilala/photos/lux/08-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 8" loading="lazy"></a><a data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/09.jpg" aria-label="Familia Balcony Lux Studio, photo 9"><img src="img/chilala/photos/lux/09-t.jpg" width="560" height="373" alt="Familia Balcony Lux Studio, photo 9" loading="lazy"></a></div></div>
-                            </div>
-                            <div class="col-lg-4 d-flex">
-                                <div class="room-info">
-                                    <h3>Familia Balcony Lux Studio</h3>
+                </div>
+            </div>
+        </section>
+        <section class="mz-room" id="lux" aria-label="Familia Balcony Lux Studio">
+            <div class="container">
+                <div class="mz-grid">
+                    <div class="mz-photos"><a class="mz-main" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/01.jpg" aria-label="Familia Balcony Lux Studio, photo 1"><img src="img/chilala/photos/lux/01.jpg" alt="Familia Balcony Lux Studio, photo 1" loading="lazy"></a><a class="mz-side" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/02.jpg" aria-label="Familia Balcony Lux Studio, photo 2"><img src="img/chilala/photos/lux/02.jpg" alt="Familia Balcony Lux Studio, photo 2" loading="lazy"></a><a class="mz-side" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/03.jpg" aria-label="Familia Balcony Lux Studio, photo 3"><img src="img/chilala/photos/lux/03.jpg" alt="Familia Balcony Lux Studio, photo 3" loading="lazy"><span class="mz-more"><span class="ms" aria-hidden="true">photo_library</span><span>9 photos</span></span></a><a class="mz-hidden" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/04.jpg" aria-label="Familia Balcony Lux Studio, photo 4"></a><a class="mz-hidden" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/05.jpg" aria-label="Familia Balcony Lux Studio, photo 5"></a><a class="mz-hidden" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/06.jpg" aria-label="Familia Balcony Lux Studio, photo 6"></a><a class="mz-hidden" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/07.jpg" aria-label="Familia Balcony Lux Studio, photo 7"></a><a class="mz-hidden" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/08.jpg" aria-label="Familia Balcony Lux Studio, photo 8"></a><a class="mz-hidden" data-fslightbox="room_lux" data-type="image" href="img/chilala/photos/lux/09.jpg" aria-label="Familia Balcony Lux Studio, photo 9"></a></div>
+                    <div class="room-info mz-info">
+                        <span class="mz-num" aria-hidden="true">05</span>
+                        <h3>Familia Balcony Lux Studio</h3>
                                     <p class="room-desc">Window, 2 bathrooms, kitchen, large sofa, double soaking tub and city-view balcony.</p>
                                     <dl class="room-specs">
                                         <div><dt><span class="ms" aria-hidden="true">square_foot</span>Size</dt><dd>47 m&sup2;</dd></div>
@@ -217,18 +185,10 @@
                                     </dl><div class="room-highlights"><h4>Highlights</h4><ul><li><span class="ms" aria-hidden="true">bathtub</span><span>Soaking tub</span></li><li><span class="ms" aria-hidden="true">weekend</span><span>Sofa lounge</span></li><li><span class="ms" aria-hidden="true">tv</span><span>TV</span></li><li><span class="ms" aria-hidden="true">mode_fan</span><span>Ceiling fan</span></li><li><span class="ms" aria-hidden="true">ac_unit</span><span>Air conditioning</span></li><li><span class="ms" aria-hidden="true">countertops</span><span>Kitchenette</span></li></ul><p><span class="ms" aria-hidden="true">restaurant</span>Every rate includes breakfast and VAT</p></div>
                                     <p class="room-price"><strong>2,400,000</strong> VND / night</p>
                                     <a href="booking.html?room=Familia%20Balcony%20Lux%20Studio#booking_section" class="room-cta">Book this room</a>
-                                </div>
-                            </div>
-                        </div>
                     </div>
-                    </div>
-                    <button class="room-arrow prev" type="button" data-bs-target="#roomSlider" data-bs-slide="prev" aria-label="Previous room"><i class="bi bi-arrow-left-short" aria-hidden="true"></i></button>
-                    <button class="room-arrow next" type="button" data-bs-target="#roomSlider" data-bs-slide="next" aria-label="Next room"><i class="bi bi-arrow-right-short" aria-hidden="true"></i></button>
                 </div>
-                
             </div>
-        </div>
-        </div>
+        </section>
         <!-- /rooms -->
     </main>
 
@@ -257,18 +217,28 @@
         <p class="site-credit">&copy; Chilala Hoi An &middot; Template by Ansonika</p>
     </footer>
 
-    <script src="js/lang.js?v=12"></script>
+    <script src="js/lang.js?v=13"></script>
     <script src="js/common_scripts.js"></script>
     <script src="js/common_functions.js"></script>
     <script src="js/motion.js"></script>
     <script>
-    // rooms.html#casa opens that room
+    // mark the room being read in the sticky bar
     (function () {
-        var i = ['suite', 'balcony', 'family', 'casa', 'lux'].indexOf(location.hash.slice(1));
-        if (i > 0) bootstrap.Carousel.getOrCreateInstance(document.getElementById('roomSlider')).to(i);
+        var links = document.querySelectorAll('.mz-nav a'), box = document.querySelector('.mz-nav .container');
+        var seen = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (!e.isIntersecting) return;
+                links.forEach(function (a) {
+                    var on = a.hash === '#' + e.target.id;
+                    a.setAttribute('aria-current', on ? 'true' : 'false');
+                    if (on) box.scrollTo({ left: a.offsetLeft - (box.clientWidth - a.clientWidth) / 2, behavior: 'smooth' });
+                });
+            });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        document.querySelectorAll('.mz-room').forEach(function (r) { seen.observe(r); });
     })();
     </script>
-    <script src="js/mobile-menu.js?v=2"></script>
+    <script src="js/mobile-menu.js?v=4"></script>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(f.method==='post'){e.preventDefault();e.stopImmediatePropagation();alert('Bản demo: biểu mẫu chưa gửi email. / Demo only: this form does not send.');}},true);</script>
 </body>
 </html>
