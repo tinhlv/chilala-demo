@@ -25,3 +25,24 @@
     }, { rootMargin: '-40% 0px -45% 0px' });
     document.querySelectorAll('.mz-room').forEach(function (r) { watch.observe(r); });
 })();
+
+// On phones the highlight lists start folded to keep the page short.
+(function () {
+    var phone = matchMedia('(max-width:767px)');
+    document.querySelectorAll('.mz-info .room-highlights').forEach(function (box) {
+        var title = box.querySelector('h4');
+        if (!title) return;
+        var button = document.createElement('button');
+        button.type = 'button';
+        while (title.firstChild) button.appendChild(title.firstChild);
+        title.appendChild(button);
+        function set(open) {
+            box.classList.toggle('closed', !open);
+            button.setAttribute('aria-expanded', open);
+        }
+        button.addEventListener('click', function () { if (phone.matches) set(box.classList.contains('closed')); });
+        function sync() { set(!phone.matches); button.tabIndex = phone.matches ? 0 : -1; }
+        phone.addEventListener('change', sync);
+        sync();
+    });
+})();
