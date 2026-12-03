@@ -31,7 +31,7 @@
     <link href="css/custom.css" rel="stylesheet">
 
     <!-- DESIGN SYSTEM (load last) -->
-    <link href="css/design-system.css?v=44" rel="stylesheet">
+    <link href="css/design-system.css?v=47" rel="stylesheet">
 </head>
 
 <body>
@@ -90,85 +90,47 @@
             </div>
         </div>
 
-        <div class="container contacts band" id="contacts">
-            <div class="row justify-content-between">
-                <div class="col-xl-4">
-                    <div data-cue="slideInUp">
-                        <div class="title">
-                            <small>Find us</small>
-                            <h2>Address</h2>
-                        </div>
-                        <p><strong>Chilala Hoi An Joint Stock Company</strong><br>60 Hung Vuong, Hoi An Ward<br>Da Nang City, Vietnam</p>
-                        <div class="phone_element no_borders"><a href="tel:+84909720720"><i class="bi bi-telephone" aria-hidden="true"></i><span><em>Phone</em>0909.720.720</span></a></div>
-                        <div class="phone_element no_borders"><a href="mailto:contact@chilala.com"><i class="bi bi-envelope" aria-hidden="true"></i><span><em>Questions</em>contact@chilala.com</span></a></div>
-                        <p>We also rent self-drive cars and motorbikes, and sell Hoi An attraction tickets at travel-agency rates.</p>
-                    </div>
+        <div class="contacts ct" id="contacts">
+            <div class="container">
+                <div class="ct-head">
+                    <p class="ct-kicker">Find us</p>
+                    <h2>Get in touch</h2>
+                    <p>Ask us about rooms, the cafe, car and motorbike rental or attraction tickets.</p>
                 </div>
-                <div class="col-xl-7" id="contact_form">
-                    <div class="form-card">
-                        <h2>Send us a message</h2>
-                        <div class="contacts_wrapper">
-                                <div id="message-contact" aria-live="polite"></div>
-                                <form method="post" action="phpmailer/contact_template_email.php" id="contactform" autocomplete="off">
-                                    <div class="row">
-                                        <div class="col-sm-6">
-                                            <div class="form-floating mb-4">
-                                                <input class="form-control" type="text" id="name_contact" name="name_contact" placeholder="Name">
-                                                <label for="name_contact">Name</label>
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-6">
-                                            <div class="form-floating mb-4">
-                                                <input class="form-control" type="text" id="lastname_contact" name="lastname_contact" placeholder="Last Name">
-                                                <label for="lastname_contact">Last name</label>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!-- /row -->
-                                    <div class="row">
-                                        <div class="col-sm-6">
-                                            <div class="form-floating mb-4">
-                                                <input class="form-control" type="email" id="email_contact" name="email_contact" placeholder="Email">
-                                                <label for="email_contact">Email</label>
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-6">
-                                            <div class="form-floating mb-4">
-                                                <input class="form-control" type="tel" id="phone_contact" name="phone_contact" placeholder="Telephone">
-                                                <label for="phone_contact">Telephone</label>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!-- /row -->
-                                    <div class="form-floating mb-4">
-                                        <textarea class="form-control" placeholder="Message" id="message_contact" name="message_contact"></textarea>
-                                        <label for="message_contact">Message</label>
-                                    </div>
-                                    <hr>
-                                    <div class="row">
-                                        <div class="col-md-6 mb-4">
-                                            <div class="row align-items-center">
-                                                <div class="col-auto">
-                                                    <label for="verify_contact" class="col-form-label"><strong>Are you human?</strong></label>
-                                                </div>
-                                                <div class="col-md-4">
-                                                    <input type="text" name="verify_contact" id="verify_contact" class="form-control" placeholder="3 + 1 = ?">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6 mb-2">
-                                            <p class="text-end"><input class="btn_1 outline" type="submit" value="Submit" id="submit-contact"></p>
-                                        </div>
-                                    </div>
-                                    <!-- / row -->
-                                </form>
-</div>
+                <div class="ct-grid">
+                    <div class="ct-card ct-info">
+                        <img src="img/chilala/facade-sign.jpg" alt="The Chilala Hoi An sign by the garden">
+                        <div class="ct-body">
+                            <h3>Chilala Hoi An</h3>
+                            <ul>
+                                <li><span class="ms" aria-hidden="true">location_on</span><div><small>Address</small><span>60 Hung Vuong, Hoi An Ward, Da Nang City</span></div></li>
+                                <li><span class="ms" aria-hidden="true">call</span><div><small>Hotline</small><a href="tel:+84909720720">0909.720.720</a></div></li>
+                                <li><span class="ms" aria-hidden="true">mail</span><div><small>Email</small><a href="mailto:contact@chilala.com">contact@chilala.com</a></div></li>
+                                <li><span class="ms" aria-hidden="true">apartment</span><div><small>Company</small><span>Chilala Hoi An Joint Stock Company</span></div></li>
+                            </ul>
+                            <a class="ct-map" href="https://www.google.com/maps/search/?api=1&amp;query=60+Hung+Vuong+Hoi+An" target="_blank" rel="noopener"><span>View on map</span><span class="ms" aria-hidden="true">arrow_forward</span></a>
+                        </div>
+                    </div>
+                    <div class="ct-card ct-form" id="contact_form">
+                        <div class="ct-body">
+                            <h3>Send us a message</h3>
+                            <div id="message-contact" aria-live="polite"></div>
+                            <form method="post" action="phpmailer/contact_template_email.php" id="contactform">
+                                <div class="ct-field"><label for="name_contact"><span>Full name</span><span class="req" aria-hidden="true">*</span></label><input class="form-control" type="text" id="name_contact" name="name_contact" autocomplete="name" required></div>
+                                <div class="ct-two">
+                                    <div class="ct-field"><label for="phone_contact"><span>Phone number</span><span class="req" aria-hidden="true">*</span></label><input class="form-control" type="tel" id="phone_contact" name="phone_contact" autocomplete="tel" required></div>
+                                    <div class="ct-field"><label for="email_contact"><span>Email</span><span class="req" aria-hidden="true">*</span></label><input class="form-control" type="email" id="email_contact" name="email_contact" autocomplete="email" required></div>
+                                </div>
+                                <div class="ct-field"><label for="purpose_contact"><span>Contact purpose</span></label><select class="form-select" id="purpose_contact" name="purpose_contact"><option value="">Select a purpose</option><option value="Room booking">Room booking</option><option value="Pho Xua Cafe">Pho Xua Cafe</option><option value="Spa &amp; Relax Area">Spa &amp; Relax Area</option><option value="Car or motorbike rental">Car or motorbike rental</option><option value="Attraction tickets">Attraction tickets</option><option value="Other">Other</option></select></div>
+                                <div class="ct-field"><label for="message_contact"><span>Message</span><span class="req" aria-hidden="true">*</span></label><textarea class="form-control" id="message_contact" name="message_contact" rows="6" maxlength="3000" required></textarea></div>
+                                <div class="ct-trap" aria-hidden="true"><label for="website_contact">Leave this field empty</label><input type="text" id="website_contact" name="website_contact" tabindex="-1" autocomplete="off"></div>
+                                <button type="submit" class="ct-send" id="submit-contact"><span class="ms" aria-hidden="true">mail</span><span>Send message</span></button>
+                            </form>
+                        </div>
                     </div>
                 </div>
             </div>
-            <!-- /row -->
         </div>
-        <!-- /container -->
     </main>
 
     <div class="map_contact">
@@ -200,11 +162,11 @@
         <p class="site-credit">&copy; Chilala Hoi An &middot; Template by Ansonika</p>
     </footer>
 
-    <script src="js/lang.js?v=13"></script>
+    <script src="js/lang.js?v=16"></script>
     <script src="js/common_scripts.js"></script>
     <script src="js/common_functions.js"></script>
     <script src="js/motion.js"></script>
-    <script src="phpmailer/validate.js"></script>
+    <script src="phpmailer/validate.js?v=2"></script>
     <script src="js/mobile-menu.js?v=4"></script>
 <script>document.addEventListener('submit',function(e){var f=e.target;if(f.method==='post'){e.preventDefault();e.stopImmediatePropagation();alert('Bản demo: biểu mẫu chưa gửi email. / Demo only: this form does not send.');}},true);</script>
 </body>

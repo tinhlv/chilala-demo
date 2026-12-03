@@ -49,11 +49,11 @@ $('#contactform').submit(function () {
 
 		$.post(action, {
 				name_contact: $('#name_contact').val(),
-				lastname_contact: $('#lastname_contact').val(),
 				email_contact: $('#email_contact').val(),
 				phone_contact: $('#phone_contact').val(),
 				message_contact: $('#message_contact').val(),
-				verify_contact: $('#verify_contact').val()
+				purpose_contact: $('#purpose_contact').val(),
+				website_contact: $('#website_contact').val()
 			},
 			function (data) {
 				document.getElementById('message-contact').innerHTML = data;
